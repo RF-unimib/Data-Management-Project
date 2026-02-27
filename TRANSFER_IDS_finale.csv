@@ -1,0 +1,358 @@
+transfer_id,player_name,from_club,to_club,market_value_eur,transfer_fee_eur,from_team_id_top5,from_league_name,from_league_id,to_team_id_top5,to_league_name,to_league_id,from_in_top5,to_in_top5
+1,Alexander Isak,Newcastle United,FC Liverpool,120000000,145000000,34,Premier League,39,40,Premier League,39,TRUE,TRUE
+2,Florian Wirtz,Bayer 04 Leverkusen,FC Liverpool,140000000,125000000,168,Bundesliga,78,40,Premier League,39,TRUE,TRUE
+3,Hugo Ekitiké,Eintracht Francoforte,FC Liverpool,75000000,95000000,169,Bundesliga,78,40,Premier League,39,TRUE,TRUE
+4,Benjamin Sesko,RB Lipsia,Manchester United,70000000,76500000,173,Bundesliga,78,33,Premier League,39,TRUE,TRUE
+5,Victor Osimhen,SSC Napoli,Galatasaray,70000000,75000000,492,Serie A,135,-1,External,-1,TRUE,FALSE
+6,Nick Woltemade,VfB Stoccarda,Newcastle United,30000000,75000000,172,Bundesliga,78,34,Premier League,39,TRUE,TRUE
+7,Bryan Mbeumo,FC Brentford,Manchester United,55000000,75000000,55,Premier League,39,33,Premier League,39,TRUE,TRUE
+8,Matheus Cunha,Wolverhampton Wanderers,Manchester United,60000000,74200000,-1,External,-1,33,Premier League,39,FALSE,TRUE
+9,Antoine Semenyo,AFC Bournemouth,Manchester City,65000000,72000000,35,Premier League,39,50,Premier League,39,TRUE,TRUE
+10,Martín Zubimendi,Real Sociedad,FC Arsenal,60000000,70000000,548,La Liga,140,42,Premier League,39,TRUE,TRUE
+11,Luis Díaz,FC Liverpool,FC Bayern Monaco,70000000,70000000,40,Premier League,39,157,Bundesliga,78,TRUE,TRUE
+12,Eberechi Eze,Crystal Palace,FC Arsenal,55000000,69300000,52,Premier League,39,42,Premier League,39,TRUE,TRUE
+13,Mateo Retegui,Atalanta,Al-Qadsiah FC,45000000,68250000,499,Serie A,135,-1,External,-1,TRUE,FALSE
+14,Viktor Gyökeres,Sporting CP,FC Arsenal,75000000,66900000,-1,External,-1,42,Premier League,39,FALSE,TRUE
+15,Xavi Simons,RB Lipsia,Tottenham Hotspur,70000000,65000000,173,Bundesliga,78,47,Premier League,39,TRUE,TRUE
+16,Mohammed Kudus,West Ham United,Tottenham Hotspur,45000000,63800000,48,Premier League,39,47,Premier League,39,TRUE,TRUE
+17,João Pedro,Brighton & Hove Albion,Chelsea FC,50000000,63700000,51,Premier League,39,49,Premier League,39,TRUE,TRUE
+18,Ilya Zabarnyi,AFC Bournemouth,FC Paris Saint-Germain,42000000,63000000,35,Premier League,39,85,Ligue 1,61,TRUE,TRUE
+19,Dean Huijsen,AFC Bournemouth,Real Madrid,60000000,62500000,35,Premier League,39,541,La Liga,140,TRUE,TRUE
+20,Anthony Elanga,Nottingham Forest,Newcastle United,42000000,61400000,65,Premier League,39,34,Premier League,39,TRUE,TRUE
+21,Yoane Wissa,FC Brentford,Newcastle United,32000000,57700000,55,Premier League,39,34,Premier League,39,TRUE,TRUE
+22,Jamie Gittens,Borussia Dortmund,Chelsea FC,50000000,56000000,165,Bundesliga,78,49,Premier League,39,TRUE,TRUE
+23,Noni Madueke,Chelsea FC,FC Arsenal,40000000,56000000,49,Premier League,39,42,Premier League,39,TRUE,TRUE
+24,Tijjani Reijnders,AC Milan,Manchester City,50000000,54900000,489,Serie A,135,50,Premier League,39,TRUE,TRUE
+25,Darwin Núñez,FC Liverpool,Al-Hilal SFC,45000000,53000000,40,Premier League,39,-1,External,-1,TRUE,FALSE
+26,Álvaro Carreras,Benfica Lisbona,Real Madrid,35000000,50000000,-1,External,-1,541,La Liga,140,FALSE,TRUE
+27,Milos Kerkez,AFC Bournemouth,FC Liverpool,45000000,46900000,35,Premier League,39,40,Premier League,39,TRUE,TRUE
+28,Alejandro Garnacho,Manchester United,Chelsea FC,45000000,46200000,33,Premier League,39,49,Premier League,39,TRUE,TRUE
+29,Jacob Ramsey,Aston Villa,Newcastle United,32000000,45150000,66,Premier League,39,34,Premier League,39,TRUE,TRUE
+30,Estêvão,SE Palmeiras,Chelsea FC,60000000,45000000,-1,External,-1,49,Premier League,39,FALSE,TRUE
+31,Franco Mastantuono,CA River Plate,Real Madrid,30000000,45000000,-1,External,-1,541,La Liga,140,FALSE,TRUE
+32,Jorrel Hato,Ajax Amsterdam,Chelsea FC,35000000,44180000,-1,External,-1,49,Premier League,39,FALSE,TRUE
+33,Mateus Fernandes,FC Southampton,West Ham United,15000000,44000000,41,Premier League,39,48,Premier League,39,TRUE,TRUE
+34,Omari Hutchinson,Ipswich Town,Nottingham Forest,22000000,43400000,57,Premier League,39,65,Premier League,39,TRUE,TRUE
+35,Dango Ouattara,AFC Bournemouth,FC Brentford,28000000,42800000,35,Premier League,39,55,Premier League,39,TRUE,TRUE
+36,Álex Baena,Villarreal CF,Atlético de Madrid,55000000,42000000,533,La Liga,140,530,La Liga,140,TRUE,TRUE
+37,Dan Ndoye,Bologna FC,Nottingham Forest,35000000,42000000,500,Serie A,135,65,Premier League,39,TRUE,TRUE
+38,Tyler Dibling,FC Southampton,FC Everton,25000000,40500000,41,Premier League,39,45,Premier League,39,TRUE,TRUE
+39,Jeremie Frimpong,Bayer 04 Leverkusen,FC Liverpool,50000000,40000000,168,Bundesliga,78,40,Premier League,39,TRUE,TRUE
+40,Conor Gallagher,Atlético de Madrid,Tottenham Hotspur,35000000,40000000,530,La Liga,140,47,Premier League,39,TRUE,TRUE
+41,Jean-Clair Todibo,OGC Nizza,West Ham United,25000000,40000000,-1,External,-1,48,Premier League,39,FALSE,TRUE
+42,Lucas Chevalier,LOSC Lilla,FC Paris Saint-Germain,30000000,40000000,79,Ligue 1,61,85,Ligue 1,61,TRUE,TRUE
+43,Brennan Johnson,Tottenham Hotspur,Crystal Palace,35000000,40000000,47,Premier League,39,52,Premier League,39,TRUE,TRUE
+44,Kevin,Shakhtar Donetsk,FC Fulham,12000000,40000000,-1,External,-1,36,Premier League,39,FALSE,TRUE
+45,Christopher Nkunku,Chelsea FC,AC Milan,35000000,37000000,49,Premier League,39,489,Serie A,135,TRUE,TRUE
+46,Rayan Aït-Nouri,Wolverhampton Wanderers,Manchester City,35000000,36800000,-1,External,-1,50,Premier League,39,FALSE,TRUE
+47,Rayan Cherki,Olympique Lione,Manchester City,45000000,36500000,-1,External,-1,50,Premier League,39,FALSE,TRUE
+48,Ardon Jashari,Club Bruges,AC Milan,32000000,36000000,-1,External,-1,489,Serie A,135,FALSE,TRUE
+49,Liam Delap,Ipswich Town,Chelsea FC,40000000,35500000,57,Premier League,39,49,Premier League,39,TRUE,TRUE
+50,Jarell Quansah,FC Liverpool,Bayer 04 Leverkusen,20000000,35000000,40,Premier League,39,168,Bundesliga,78,TRUE,TRUE
+51,Malik Tillman,PSV Eindhoven,Bayer 04 Leverkusen,32000000,35000000,-1,External,-1,168,Bundesliga,78,FALSE,TRUE
+52,Mathys Tel,FC Bayern Monaco,Tottenham Hotspur,35000000,35000000,157,Bundesliga,78,47,Premier League,39,TRUE,TRUE
+53,Dilane Bakwa,RC Strasburgo,Nottingham Forest,25000000,35000000,95,Ligue 1,61,65,Premier League,39,TRUE,TRUE
+54,Malick Thiaw,AC Milan,Newcastle United,18000000,35000000,489,Serie A,135,34,Premier League,39,TRUE,TRUE
+55,Bafodé Diakité,LOSC Lilla,AFC Bournemouth,28000000,35000000,79,Ligue 1,61,35,Premier League,39,TRUE,TRUE
+56,Charalampos Kostoulas,Olympiacos Pireo,Brighton & Hove Albion,12000000,35000000,-1,External,-1,51,Premier League,39,FALSE,TRUE
+57,Mohamed Simakan,RB Lipsia,Al-Nassr FC,23000000,35000000,173,Bundesliga,78,-1,External,-1,TRUE,FALSE
+58,Eliesse Ben Seghir,AS Monaco,Bayer 04 Leverkusen,28000000,32000000,91,Ligue 1,61,168,Bundesliga,78,TRUE,TRUE
+59,Francisco Conceição,FC Porto,Juventus FC,28000000,32000000,-1,External,-1,496,Serie A,135,FALSE,TRUE
+61,Habib Diarra,RC Strasburgo,AFC Sunderland,20000000,31500000,95,Ligue 1,61,-1,External,-1,TRUE,FALSE
+62,James Trafford,FC Burnley,Manchester City,22000000,31200000,-1,External,-1,50,Premier League,39,FALSE,TRUE
+63,Giovanni Leoni,Parma Calcio,FC Liverpool,18000000,31000000,523,Serie A,135,40,Premier League,39,TRUE,TRUE
+64,Georges Mikautadze,Olympique Lione,Villarreal CF,22000000,31000000,-1,External,-1,533,La Liga,140,FALSE,TRUE
+65,Sam Beukema,Bologna FC,SSC Napoli,28000000,31000000,500,Serie A,135,492,Serie A,135,TRUE,TRUE
+66,Wilfried Singo,AS Monaco,Galatasaray,25000000,30770000,91,Ligue 1,61,-1,External,-1,TRUE,FALSE
+67,Jobe Bellingham,AFC Sunderland,Borussia Dortmund,22000000,30500000,-1,External,-1,165,Bundesliga,78,FALSE,TRUE
+68,Gianluigi Donnarumma,FC Paris Saint-Germain,Manchester City,40000000,30000000,85,Ligue 1,61,50,Premier League,39,TRUE,TRUE
+70,Enzo Millot,VfB Stoccarda,Al-Ahli SFC,35000000,30000000,172,Bundesliga,78,-1,External,-1,TRUE,FALSE
+71,Thierno Barry,Villarreal CF,FC Everton,20000000,30000000,533,La Liga,140,45,Premier League,39,TRUE,TRUE
+72,Evann Guessand,OGC Nizza,Aston Villa,25000000,30000000,-1,External,-1,66,Premier League,39,FALSE,TRUE
+73,Arnaud Kalimuendo,Stade Rennes FC,Nottingham Forest,22000000,30000000,-1,External,-1,65,Premier League,39,FALSE,TRUE
+74,Yéremy Pino,Villarreal CF,Crystal Palace,30000000,30000000,533,La Liga,140,52,Premier League,39,TRUE,TRUE
+75,João Félix,Chelsea FC,Al-Nassr FC,20000000,30000000,49,Premier League,39,-1,External,-1,TRUE,FALSE
+76,Taty Castellanos,SS Lazio,West Ham United,25000000,29000000,487,Serie A,135,48,Premier League,39,TRUE,TRUE
+77,Djordje Petrovic,Chelsea FC,AFC Bournemouth,20000000,28900000,49,Premier League,39,35,Premier League,39,TRUE,TRUE
+78,Lesley Ugochukwu,Chelsea FC,FC Burnley,18000000,28700000,49,Premier League,39,-1,External,-1,TRUE,FALSE
+79,Kiernan Dewsbury-Hall,Chelsea FC,FC Everton,20000000,28650000,49,Premier League,39,45,Premier League,39,TRUE,TRUE
+80,Nico González,ACF Fiorentina,Juventus FC,24000000,28100000,502,Serie A,135,496,Serie A,135,TRUE,TRUE
+81,Mattéo Guendouzi,SS Lazio,Fenerbahce,28000000,28000000,487,Serie A,135,-1,External,-1,TRUE,FALSE
+83,Jørgen Strand Larsen,Celta de Vigo,Wolverhampton Wanderers,30000000,27000000,538,La Liga,140,-1,External,-1,TRUE,FALSE
+86,Dávid Hancko,Feyenoord Rotterdam,Atlético de Madrid,30000000,26000000,-1,External,-1,530,La Liga,140,FALSE,TRUE
+88,Lorenzo Lucca,Udinese Calcio,SSC Napoli,25000000,26000000,494,Serie A,135,492,Serie A,135,TRUE,TRUE
+89,James McAtee,Manchester City,Nottingham Forest,20000000,25500000,50,Premier League,39,65,Premier League,39,TRUE,TRUE
+90,Theo Hernández,AC Milan,Al-Hilal SFC,35000000,25000000,489,Serie A,135,-1,External,-1,TRUE,FALSE
+91,Kingsley Coman,FC Bayern Monaco,Al-Nassr FC,30000000,25000000,157,Bundesliga,78,-1,External,-1,TRUE,FALSE
+92,Wesley,Clube Regatas Flamengo,AS Roma,20000000,25000000,-1,External,-1,497,Serie A,135,FALSE,TRUE
+93,Loïc Badé,Siviglia FC,Bayer 04 Leverkusen,25000000,25000000,-1,External,-1,168,Bundesliga,78,FALSE,TRUE
+94,Equi Fernández,Al-Qadsiah FC,Bayer 04 Leverkusen,12000000,25000000,-1,External,-1,168,Bundesliga,78,FALSE,TRUE
+95,Joan García,RCD Espanyol Barcellona,FC Barcellona,25000000,25000000,540,La Liga,140,529,La Liga,140,TRUE,TRUE
+96,Kevin Danso,RC Lens,Tottenham Hotspur,25000000,25000000,116,Ligue 1,61,47,Premier League,39,TRUE,TRUE
+97,Roberto Piccoli,Cagliari Calcio,ACF Fiorentina,12000000,25000000,490,Serie A,135,502,Serie A,135,TRUE,TRUE
+98,Nikola Krstović,US Lecce,Atalanta,15000000,25000000,867,Serie A,135,499,Serie A,135,TRUE,TRUE
+100,Noa Lang,PSV Eindhoven,SSC Napoli,25000000,25000000,-1,External,-1,492,Serie A,135,FALSE,TRUE
+101,Valentin Atangana,Stade Reims,Al-Ahli SFC,10000000,25000000,93,Ligue 1,61,-1,External,-1,TRUE,FALSE
+102,Renato Veiga,Chelsea FC,Villarreal CF,25000000,24500000,49,Premier League,39,533,La Liga,140,TRUE,TRUE
+103,Simon Adingra,Brighton & Hove Albion,AFC Sunderland,28000000,24400000,51,Premier League,39,-1,External,-1,TRUE,FALSE
+104,Johnny Cardoso,Real Betis Balompié,Atlético de Madrid,25000000,24000000,543,La Liga,140,530,La Liga,140,TRUE,TRUE
+105,Conrad Harder,Sporting CP,RB Lipsia,24000000,24000000,-1,External,-1,173,Bundesliga,78,FALSE,TRUE
+106,Neil El Aynaoui,RC Lens,AS Roma,15000000,23500000,116,Ligue 1,61,497,Serie A,135,TRUE,TRUE
+107,Ben Gannon-Doak,FC Liverpool,AFC Bournemouth,14000000,23200000,40,Premier League,39,35,Premier League,39,TRUE,TRUE
+108,Marc Guéhi,Crystal Palace,Manchester City,55000000,23000000,52,Premier League,39,50,Premier League,39,TRUE,TRUE
+109,Samuele Ricci,Torino FC,AC Milan,30000000,23000000,503,Serie A,135,489,Serie A,135,TRUE,TRUE
+110,Danilo,Nottingham Forest,Botafogo de Futebol e Regatas,28000000,23000000,65,Premier League,39,-1,External,-1,TRUE,FALSE
+111,Ange-Yoan Bonny,Parma Calcio,Inter,20000000,23000000,523,Serie A,135,505,Serie A,135,TRUE,TRUE
+112,Nayef Aguerd,West Ham United,Olympique Marsiglia,18000000,23000000,48,Premier League,39,-1,External,-1,TRUE,FALSE
+113,Enzo Le Fée,AS Roma,AFC Sunderland,18000000,23000000,497,Serie A,135,-1,External,-1,TRUE,FALSE
+114,Pablo,Gil Vicente FC,West Ham United,5000000,23000000,-1,External,-1,48,Premier League,39,FALSE,TRUE
+115,Fer López,Celta de Vigo,Wolverhampton Wanderers,5000000,23000000,538,La Liga,140,-1,External,-1,TRUE,FALSE
+116,Jaydee Canvot,FC Tolosa,Crystal Palace,4000000,23000000,96,Ligue 1,61,52,Premier League,39,TRUE,TRUE
+117,Armando Broja,Chelsea FC,FC Burnley,12000000,23000000,49,Premier League,39,-1,External,-1,TRUE,FALSE
+118,Luis Henrique,Olympique Marsiglia,Inter,25000000,22800000,-1,External,-1,505,Serie A,135,FALSE,TRUE
+120,Jesús Rodríguez,Real Betis Balompié,Como 1907,30000000,22500000,543,La Liga,140,895,Serie A,135,TRUE,TRUE
+122,Fábio Silva,Wolverhampton Wanderers,Borussia Dortmund,20000000,22500000,-1,External,-1,165,Bundesliga,78,FALSE,TRUE
+123,Ladislav Krejci,Girona FC,Wolverhampton Wanderers,12000000,22500000,547,La Liga,140,-1,External,-1,TRUE,FALSE
+124,Dário Essugo,Sporting CP,Chelsea FC,20000000,22270000,-1,External,-1,49,Premier League,39,FALSE,TRUE
+126,Antony,Manchester United,Real Betis Balompié,35000000,22000000,33,Premier League,39,543,La Liga,140,TRUE,TRUE
+127,Giacomo Raspadori,SSC Napoli,Atlético de Madrid,25000000,22000000,492,Serie A,135,530,La Liga,140,TRUE,TRUE
+128,Robinio Vaz,Olympique Marsiglia,AS Roma,10000000,22000000,-1,External,-1,497,Serie A,135,FALSE,TRUE
+130,Samuel Lino,Atlético de Madrid,Clube Regatas Flamengo,22000000,22000000,530,La Liga,140,-1,External,-1,TRUE,FALSE
+131,Giacomo Raspadori,Atlético de Madrid,Atalanta,22000000,22000000,530,La Liga,140,499,Serie A,135,TRUE,TRUE
+133,Heung-min Son,Tottenham Hotspur,Los Angeles FC,20000000,22000000,47,Premier League,39,-1,External,-1,TRUE,FALSE
+134,El Hadji Malick Diouf,SK Slavia Praga,West Ham United,18000000,22000000,-1,External,-1,48,Premier League,39,FALSE,TRUE
+135,Jonathan Burkardt,1.FSV Magonza 05,Eintracht Francoforte,35000000,21000000,-1,External,-1,169,Bundesliga,78,FALSE,TRUE
+136,Thiago Almada,Botafogo de Futebol e Regatas,Atlético de Madrid,25000000,21000000,-1,External,-1,530,La Liga,140,FALSE,TRUE
+137,Ritsu Doan,SC Friburgo,Eintracht Francoforte,25000000,21000000,160,Bundesliga,78,169,Bundesliga,78,TRUE,TRUE
+138,Senne Lammens,Royal Antwerp FC,Manchester United,9000000,21000000,-1,External,-1,33,Premier League,39,FALSE,TRUE
+139,Amine Adli,Bayer 04 Leverkusen,AFC Bournemouth,18000000,21000000,168,Bundesliga,78,35,Premier League,39,TRUE,TRUE
+140,Mads Hermansen,Leicester City,West Ham United,15000000,20800000,46,Premier League,39,48,Premier League,39,TRUE,TRUE
+142,Odilon Kossounou,Bayer 04 Leverkusen,Atalanta,25000000,20000000,168,Bundesliga,78,499,Serie A,135,TRUE,TRUE
+143,Koni De Winter,Genoa CFC,AC Milan,22000000,20000000,495,Serie A,135,489,Serie A,135,TRUE,TRUE
+145,Arthur Vermeeren,Atlético de Madrid,RB Lipsia,22000000,20000000,530,La Liga,140,173,Bundesliga,78,TRUE,TRUE
+146,Yan Couto,Manchester City,Borussia Dortmund,20000000,20000000,50,Premier League,39,165,Bundesliga,78,TRUE,TRUE
+147,Carney Chukwuemeka,Chelsea FC,Borussia Dortmund,18000000,20000000,49,Premier League,39,165,Bundesliga,78,TRUE,TRUE
+148,Andy Diouf,RC Lens,Inter,15000000,20000000,116,Ligue 1,61,505,Serie A,135,TRUE,TRUE
+151,Anton Stach,TSG 1899 Hoffenheim,Leeds United,14000000,20000000,167,Bundesliga,78,-1,External,-1,TRUE,FALSE
+153,Antoni Milambo,Feyenoord Rotterdam,FC Brentford,18000000,20000000,-1,External,-1,55,Premier League,39,FALSE,TRUE
+154,Maxim De Cuyper,Club Bruges,Brighton & Hove Albion,16000000,20000000,-1,External,-1,51,Premier League,39,FALSE,TRUE
+155,Yan Diomande,CD Leganés,RB Lipsia,1500000,20000000,537,La Liga,140,173,Bundesliga,78,TRUE,TRUE
+156,Rômulo,Göztepe,RB Lipsia,11000000,20000000,-1,External,-1,173,Bundesliga,78,FALSE,TRUE
+157,Nathan Zézé,FC Nantes,NEOM SC,15000000,20000000,83,Ligue 1,61,-1,External,-1,TRUE,FALSE
+159,Sindre Walle Egeli,FC Nordsjaelland,Ipswich Town,15000000,20000000,-1,External,-1,57,Premier League,39,FALSE,TRUE
+160,Noah Okafor,AC Milan,Leeds United,13000000,19000000,489,Serie A,135,-1,External,-1,TRUE,FALSE
+161,Igor Jesus,Botafogo de Futebol e Regatas,Nottingham Forest,15000000,19000000,-1,External,-1,65,Premier League,39,FALSE,TRUE
+162,Nicolas Kühn,Celtic Glasgow,Como 1907,12000000,19000000,-1,External,-1,895,Serie A,135,FALSE,TRUE
+163,Johan Bakayoko,PSV Eindhoven,RB Lipsia,30000000,18000000,-1,External,-1,173,Bundesliga,78,FALSE,TRUE
+164,Martin Baturina,GNK Dinamo Zagabria,Como 1907,22000000,18000000,-1,External,-1,895,Serie A,135,FALSE,TRUE
+165,Miguel Gutiérrez,Girona FC,SSC Napoli,20000000,18000000,547,La Liga,140,492,Serie A,135,TRUE,TRUE
+167,Jaka Bijol,Udinese Calcio,Leeds United,18000000,18000000,494,Serie A,135,-1,External,-1,TRUE,FALSE
+168,Michael Kayode,ACF Fiorentina,FC Brentford,18000000,17500000,502,Serie A,135,55,Premier League,39,TRUE,TRUE
+169,Lloyd Kelly,Newcastle United,Juventus FC,16000000,17200000,34,Premier League,39,496,Serie A,135,TRUE,TRUE
+170,Pervis Estupiñán,Brighton & Hove Albion,AC Milan,30000000,17000000,51,Premier League,39,489,Serie A,135,TRUE,TRUE
+171,Nicolò Rovella,Juventus FC,SS Lazio,30000000,17000000,496,Serie A,135,487,Serie A,135,TRUE,TRUE
+172,Matteo Ruggeri,Atalanta,Atlético de Madrid,16000000,17000000,499,Serie A,135,530,La Liga,140,TRUE,TRUE
+174,Soungoutou Magassa,AS Monaco,West Ham United,12000000,17000000,91,Ligue 1,61,48,Premier League,39,TRUE,TRUE
+176,Joaquín Panichelli,Deportivo Alavés,RC Strasburgo,7000000,17000000,-1,External,-1,95,Ligue 1,61,FALSE,TRUE
+177,Kamaldeen Sulemana,FC Southampton,Atalanta,13000000,17000000,41,Premier League,39,499,Serie A,135,TRUE,TRUE
+178,Nicola Zalewski,Inter,Atalanta,12000000,17000000,505,Serie A,135,499,Serie A,135,TRUE,TRUE
+179,Jonathan Rowe,Olympique Marsiglia,Bologna FC,12000000,17000000,-1,External,-1,500,Serie A,135,FALSE,TRUE
+182,Honest Ahanor,Genoa CFC,Atalanta,5000000,17000000,495,Serie A,135,499,Serie A,135,TRUE,TRUE
+183,Kenneth Taylor,Ajax Amsterdam,SS Lazio,23000000,16850000,-1,External,-1,487,Serie A,135,FALSE,TRUE
+184,Nicolas Jackson,Chelsea FC,FC Bayern Monaco,50000000,16500000,49,Premier League,39,157,Bundesliga,78,TRUE,TRUE
+185,Alberto Moleiro,UD Las Palmas,Villarreal CF,25000000,16000000,534,La Liga,140,533,La Liga,140,TRUE,TRUE
+186,Marc Pubill,UD Almería,Atlético de Madrid,4000000,16000000,-1,External,-1,530,La Liga,140,FALSE,TRUE
+189,Ezechiel Banzuzi,Oud-Heverlee Leuven,RB Lipsia,13000000,16000000,-1,External,-1,173,Bundesliga,78,FALSE,TRUE
+192,Edon Zhegrova,LOSC Lilla,Juventus FC,25000000,15500000,79,Ligue 1,61,496,Serie A,135,TRUE,TRUE
+193,Loum Tchaouna,SS Lazio,FC Burnley,10000000,15150000,487,Serie A,135,-1,External,-1,TRUE,FALSE
+194,Cristhian Mosquera,Valencia CF,FC Arsenal,30000000,15000000,532,La Liga,140,42,Premier League,39,TRUE,TRUE
+196,Paul Wanner,FC Bayern Monaco,PSV Eindhoven,18000000,15000000,157,Bundesliga,78,-1,External,-1,TRUE,FALSE
+198,Vanja Milinković-Savić,Torino FC,SSC Napoli,16000000,15000000,503,Serie A,135,492,Serie A,135,TRUE,TRUE
+199,Carlos Alcaraz,Clube Regatas Flamengo,FC Everton,14000000,15000000,-1,External,-1,45,Premier League,39,FALSE,TRUE
+200,Badredine Bouanani,OGC Nizza,VfB Stoccarda,7000000,15000000,-1,External,-1,172,Bundesliga,78,FALSE,TRUE
+201,Vini Souza,Sheffield United,VfL Wolfsburg,15000000,15000000,-1,External,-1,161,Bundesliga,78,FALSE,TRUE
+202,Souza,Santos FC,Tottenham Hotspur,5000000,15000000,-1,External,-1,47,Premier League,39,FALSE,TRUE
+203,Sverre Nypan,Rosenborg BK,Manchester City,15000000,15000000,-1,External,-1,50,Premier League,39,FALSE,TRUE
+204,Granit Xhaka,Bayer 04 Leverkusen,AFC Sunderland,12000000,15000000,168,Bundesliga,78,-1,External,-1,TRUE,FALSE
+205,Simon Sohm,Parma Calcio,ACF Fiorentina,5000000,15000000,523,Serie A,135,502,Serie A,135,TRUE,TRUE
+206,Lucas Høgsberg,FC Nordsjaelland,RC Strasburgo,3500000,15000000,-1,External,-1,95,Ligue 1,61,FALSE,TRUE
+207,Alberto Costa,Juventus FC,FC Porto,10000000,15000000,496,Serie A,135,-1,External,-1,TRUE,FALSE
+208,Veljko Milosavljevic,Stella Rossa Belgrado,AFC Bournemouth,1000000,15000000,-1,External,-1,35,Premier League,39,FALSE,TRUE
+209,Vladyslav Vanat,Dynamo Kyiv,Girona FC,15000000,15000000,-1,External,-1,547,La Liga,140,FALSE,TRUE
+210,Tuta,Eintracht Francoforte,Al-Duhail SC,15000000,15000000,169,Bundesliga,78,-1,External,-1,TRUE,FALSE
+211,Rodrigo De Paul,Atlético de Madrid,Inter Miami CF,15000000,15000000,530,La Liga,140,-1,External,-1,TRUE,FALSE
+212,Caoimhín Kelleher,FC Liverpool,FC Brentford,20000000,14800000,40,Premier League,39,55,Premier League,39,TRUE,TRUE
+213,Lazar Samardžić,Udinese Calcio,Atalanta,17000000,14800000,494,Serie A,135,499,Serie A,135,TRUE,TRUE
+214,Mohamed Amoura,Union Saint-Gilloise,VfL Wolfsburg,32000000,14750000,-1,External,-1,161,Bundesliga,78,FALSE,TRUE
+216,Petar Sučić,GNK Dinamo Zagabria,Inter,14000000,14600000,-1,External,-1,505,Serie A,135,FALSE,TRUE
+218,Mathis Amougou,Chelsea FC,RC Strasburgo,10000000,14500000,49,Premier League,39,95,Ligue 1,61,TRUE,TRUE
+219,Pierre Kalulu,AC Milan,Juventus FC,28000000,14300000,489,Serie A,135,496,Serie A,135,TRUE,TRUE
+220,Michele Di Gregorio,AC Monza,Juventus FC,18000000,14300000,1579,Serie A,135,496,Serie A,135,TRUE,TRUE
+221,Mamadou Sarr,RC Strasburgo,Chelsea FC,20000000,14000000,95,Ligue 1,61,49,Premier League,39,TRUE,TRUE
+222,Andrija Maksimovic,Stella Rossa Belgrado,RB Lipsia,15000000,14000000,-1,External,-1,173,Bundesliga,78,FALSE,TRUE
+223,Luís Guilherme,West Ham United,Sporting CP,10000000,14000000,48,Premier League,39,-1,External,-1,TRUE,FALSE
+224,Jayden Addai,AZ Alkmaar,Como 1907,1500000,14000000,-1,External,-1,895,Serie A,135,FALSE,TRUE
+225,Bashir Humphreys,Chelsea FC,FC Burnley,7000000,14000000,49,Premier League,39,-1,External,-1,TRUE,FALSE
+226,Finn Azaz,FC Middlesbrough,FC Southampton,16000000,13900000,-1,External,-1,41,Premier League,39,FALSE,TRUE
+227,Kasey McAteer,Leicester City,Ipswich Town,2000000,13900000,46,Premier League,39,57,Premier League,39,TRUE,TRUE
+228,Sean Longstaff,Newcastle United,Leeds United,20000000,13800000,34,Premier League,39,-1,External,-1,TRUE,FALSE
+229,Pierre-Emile Højbjerg,Tottenham Hotspur,Olympique Marsiglia,20000000,13500000,47,Premier League,39,-1,External,-1,TRUE,FALSE
+230,Nicolò Fagioli,Juventus FC,ACF Fiorentina,18000000,13500000,496,Serie A,135,502,Serie A,135,TRUE,TRUE
+231,Adrien Truffert,Stade Rennes FC,AFC Bournemouth,15000000,13500000,-1,External,-1,35,Premier League,39,FALSE,TRUE
+232,Estéban Lepaul,Angers SCO,Stade Rennes FC,7000000,13500000,77,Ligue 1,61,-1,External,-1,TRUE,FALSE
+233,Amadou Koné,Stade Reims,NEOM SC,4000000,13330000,93,Ligue 1,61,-1,External,-1,TRUE,FALSE
+235,Nehuén Pérez,Udinese Calcio,FC Porto,13000000,13300000,494,Serie A,135,-1,External,-1,TRUE,FALSE
+236,Albert Gudmundsson,Genoa CFC,ACF Fiorentina,18000000,13000000,495,Serie A,135,502,Serie A,135,TRUE,TRUE
+238,Tiago Tomás,VfL Wolfsburg,VfB Stoccarda,12000000,13000000,161,Bundesliga,78,172,Bundesliga,78,TRUE,TRUE
+239,Breel Embolo,AS Monaco,Stade Rennes FC,12000000,13000000,91,Ligue 1,61,-1,External,-1,TRUE,FALSE
+240,Petar Ratkov,Red Bull Salisburgo,SS Lazio,7000000,13000000,-1,External,-1,487,Serie A,135,FALSE,TRUE
+241,Nicolò Savona,Juventus FC,Nottingham Forest,12000000,13000000,496,Serie A,135,65,Premier League,39,TRUE,TRUE
+242,Máximo Perrone,Manchester City,Como 1907,12000000,13000000,50,Premier League,39,895,Serie A,135,TRUE,TRUE
+243,João Mário,FC Porto,Juventus FC,10000000,12600000,-1,External,-1,496,Serie A,135,FALSE,TRUE
+244,Jackson Tchatchoua,Hellas Verona,Wolverhampton Wanderers,8000000,12500000,504,Serie A,135,-1,External,-1,TRUE,FALSE
+246,Roberto Piccoli,Atalanta,Cagliari Calcio,12000000,12500000,499,Serie A,135,490,Serie A,135,TRUE,TRUE
+247,Ramón Sosa,Nottingham Forest,SE Palmeiras,12000000,12500000,65,Premier League,39,-1,External,-1,TRUE,FALSE
+248,Sofyan Amrabat,ACF Fiorentina,Fenerbahce,17000000,12000000,502,Serie A,135,-1,External,-1,TRUE,FALSE
+249,Jair Cunha,Botafogo de Futebol e Regatas,Nottingham Forest,13000000,12000000,-1,External,-1,65,Premier League,39,FALSE,TRUE
+250,Ibrahim Maza,Hertha BSC,Bayer 04 Leverkusen,12000000,12000000,-1,External,-1,168,Bundesliga,78,FALSE,TRUE
+251,Lorenz Assignon,Stade Rennes FC,VfB Stoccarda,9000000,12000000,-1,External,-1,172,Bundesliga,78,FALSE,TRUE
+252,Caspar Jander,1.FC Norimberga,FC Southampton,7000000,12000000,-1,External,-1,41,Premier League,39,FALSE,TRUE
+253,Lilian Brassier,Stade Brest 29,Stade Rennes FC,10000000,12000000,106,Ligue 1,61,-1,External,-1,TRUE,FALSE
+254,Nordi Mukiele,FC Paris Saint-Germain,AFC Sunderland,10000000,12000000,85,Ligue 1,61,-1,External,-1,TRUE,FALSE
+257,Brian Madjo,FC Metz,Aston Villa,4000000,12000000,112,Ligue 1,61,66,Premier League,39,TRUE,TRUE
+260,Jesús Areso,CA Osasuna,Athletic Bilbao,12000000,12000000,727,La Liga,140,-1,External,-1,TRUE,FALSE
+262,Alex Tóth,Ferencvárosi TC,AFC Bournemouth,8000000,12000000,-1,External,-1,35,Premier League,39,FALSE,TRUE
+263,Pau Víctor,FC Barcellona,SC Braga,4000000,12000000,529,La Liga,140,-1,External,-1,TRUE,FALSE
+264,Tom Watson,AFC Sunderland,Brighton & Hove Albion,8000000,12000000,-1,External,-1,51,Premier League,39,FALSE,TRUE
+266,Nelson Deossa,CF Monterrey,Real Betis Balompié,6000000,11700000,-1,External,-1,543,La Liga,140,FALSE,TRUE
+267,Christian Nørgaard,FC Brentford,FC Arsenal,11000000,11600000,55,Premier League,39,42,Premier League,39,TRUE,TRUE
+268,Omar Alderete,Getafe CF,AFC Sunderland,8000000,11600000,546,La Liga,140,-1,External,-1,TRUE,FALSE
+269,Gabriel Gudmundsson,LOSC Lilla,Leeds United,7000000,11600000,79,Ligue 1,61,-1,External,-1,TRUE,FALSE
+271,Azor Matusiwa,Stade Rennes FC,Ipswich Town,8000000,11500000,-1,External,-1,57,Premier League,39,FALSE,TRUE
+272,Hamza Igamane,Glasgow Rangers,LOSC Lilla,7000000,11500000,-1,External,-1,79,Ligue 1,61,FALSE,TRUE
+274,Ederson,Manchester City,Fenerbahce,20000000,11000000,50,Premier League,39,-1,External,-1,TRUE,FALSE
+275,Yangel Herrera,Girona FC,Real Sociedad,15000000,11000000,547,La Liga,140,548,La Liga,140,TRUE,TRUE
+276,Luka Vuskovic,HNK Hajduk Spalato,Tottenham Hotspur,12000000,11000000,-1,External,-1,47,Premier League,39,FALSE,TRUE
+277,Raúl Moro,Real Valladolid CF,Ajax Amsterdam,7500000,11000000,720,La Liga,140,-1,External,-1,TRUE,FALSE
+278,Martin Vitík,AC Sparta Praga,Bologna FC,11000000,11000000,-1,External,-1,500,Serie A,135,FALSE,TRUE
+280,Diego Coppola,Hellas Verona,Brighton & Hove Albion,10000000,11000000,504,Serie A,135,51,Premier League,39,TRUE,TRUE
+281,Mark Flekken,FC Brentford,Bayer 04 Leverkusen,10000000,11000000,55,Premier League,39,168,Bundesliga,78,TRUE,TRUE
+283,Ko Itakura,Borussia Mönchengladbach,Ajax Amsterdam,12000000,10500000,163,Bundesliga,78,-1,External,-1,TRUE,FALSE
+286,Andrew Omobamidele,Nottingham Forest,RC Strasburgo,8000000,10500000,65,Premier League,39,95,Ligue 1,61,TRUE,TRUE
+290,Trent Alexander-Arnold,FC Liverpool,Real Madrid,75000000,10000000,40,Premier League,39,541,La Liga,140,TRUE,TRUE
+291,Andreas Pereira,FC Fulham,SE Palmeiras,18000000,10000000,36,Premier League,39,-1,External,-1,TRUE,FALSE
+294,Samuel Mbangula,Juventus FC,SV Werder Brema,14000000,10000000,496,Serie A,135,162,Bundesliga,78,TRUE,TRUE
+297,Benedict Hollerbach,1.FC Union Berlino,1.FSV Magonza 05,12000000,10000000,182,Bundesliga,78,-1,External,-1,TRUE,FALSE
+298,Valentín Barco,Brighton & Hove Albion,RC Strasburgo,12000000,10000000,51,Premier League,39,95,Ligue 1,61,TRUE,TRUE
+301,Zachary Athekame,BSC Young Boys,AC Milan,5000000,10000000,-1,External,-1,489,Serie A,135,FALSE,TRUE
+302,Ernest Poku,AZ Alkmaar,Bayer 04 Leverkusen,4000000,10000000,-1,External,-1,168,Bundesliga,78,FALSE,TRUE
+303,Yuito Suzuki,Bröndby IF,SC Friburgo,10000000,10000000,-1,External,-1,160,Bundesliga,78,FALSE,TRUE
+304,Stanis Idumbo,Siviglia FC,AS Monaco,2500000,10000000,-1,External,-1,91,Ligue 1,61,FALSE,TRUE
+305,Alysson,Grêmio Porto Alegrense,Aston Villa,8000000,10000000,-1,External,-1,66,Premier League,39,FALSE,TRUE
+307,Jacopo Fazzini,Empoli FC,ACF Fiorentina,10000000,10000000,511,Serie A,135,502,Serie A,135,TRUE,TRUE
+308,Kendry Páez,Independiente del Valle,Chelsea FC,10000000,10000000,-1,External,-1,49,Premier League,39,FALSE,TRUE
+311,Marco Brescianini,Frosinone Calcio,Atalanta,8000000,10000000,-1,External,-1,499,Serie A,135,FALSE,TRUE
+312,Tyler Morton,FC Liverpool,Olympique Lione,7000000,10000000,40,Premier League,39,-1,External,-1,TRUE,FALSE
+313,Santiago Mouriño,Atlético de Madrid,Villarreal CF,3000000,10000000,530,La Liga,140,533,La Liga,140,TRUE,TRUE
+314,Kaye Furo,Club Bruges,FC Brentford,2500000,10000000,-1,External,-1,55,Premier League,39,FALSE,TRUE
+317,Saïmon Bouabré,AS Monaco,NEOM SC,300000,10000000,91,Ligue 1,61,-1,External,-1,TRUE,FALSE
+320,Yarek Gasiorowski,Valencia CF,PSV Eindhoven,7500000,9800000,532,La Liga,140,-1,External,-1,TRUE,FALSE
+322,Julio Enciso,Brighton & Hove Albion,RC Strasburgo,22000000,9500000,51,Premier League,39,95,Ligue 1,61,TRUE,TRUE
+324,Aleksandar Stanković,Inter,Club Bruges,11000000,9500000,505,Serie A,135,-1,External,-1,TRUE,FALSE
+325,Kento Shiogai,NEC Nijmegen,VfL Wolfsburg,2500000,9500000,-1,External,-1,161,Bundesliga,78,FALSE,TRUE
+326,Jaidon Anthony,AFC Bournemouth,FC Burnley,9000000,9500000,35,Premier League,39,-1,External,-1,TRUE,FALSE
+327,Nhoa Sangui,Stade Reims,Paris FC,2500000,9500000,93,Ligue 1,61,-1,External,-1,TRUE,FALSE
+328,James Justin,Leicester City,Leeds United,13000000,9300000,46,Premier League,39,-1,External,-1,TRUE,FALSE
+329,Tom Fellows,West Bromwich Albion,FC Southampton,10000000,9250000,-1,External,-1,41,Premier League,39,FALSE,TRUE
+331,Lorenzo Lucca,Udinese Calcio,SSC Napoli,22000000,9000000,494,Serie A,135,492,Serie A,135,TRUE,TRUE
+333,Adam Aznou,FC Bayern Monaco,FC Everton,4000000,9000000,157,Bundesliga,78,45,Premier League,39,TRUE,TRUE
+335,Matija Frigan,KVC Westerlo,Parma Calcio,7500000,9000000,-1,External,-1,523,Serie A,135,FALSE,TRUE
+336,Natan,SSC Napoli,Real Betis Balompié,9000000,9000000,492,Serie A,135,543,La Liga,140,TRUE,TRUE
+337,Léo Scienza,1.FC Heidenheim 1846,FC Southampton,3000000,9000000,180,Bundesliga,78,41,Premier League,39,TRUE,TRUE
+338,Samuel Dahl,AS Roma,Benfica Lisbona,7000000,9000000,497,Serie A,135,-1,External,-1,TRUE,FALSE
+340,Emerson Royal,AC Milan,Clube Regatas Flamengo,9000000,9000000,489,Serie A,135,-1,External,-1,TRUE,FALSE
+341,Tajon Buchanan,Inter,Villarreal CF,6000000,9000000,505,Serie A,135,533,La Liga,140,TRUE,TRUE
+342,Mamadou Diakhon,Stade Reims,Club Bruges,3000000,9000000,93,Ligue 1,61,-1,External,-1,TRUE,FALSE
+344,Luca Marianucci,Empoli FC,SSC Napoli,7500000,9000000,511,Serie A,135,492,Serie A,135,TRUE,TRUE
+346,Nathan Broadhead,Ipswich Town,Wrexham AFC,4500000,8700000,57,Premier League,39,-1,External,-1,TRUE,FALSE
+347,Marcelino Núñez,Norwich City,Ipswich Town,6000000,8650000,-1,External,-1,57,Premier League,39,FALSE,TRUE
+348,Youssef Chermiti,FC Everton,Glasgow Rangers,8000000,8600000,45,Premier League,39,-1,External,-1,TRUE,FALSE
+350,Dennis Man,Parma Calcio,PSV Eindhoven,10000000,8500000,523,Serie A,135,-1,External,-1,TRUE,FALSE
+352,Cyriaque Irié,ESTAC Troyes,SC Friburgo,8000000,8500000,-1,External,-1,160,Bundesliga,78,FALSE,TRUE
+353,Christian Ordóñez,CA Vélez Sarsfield,Parma Calcio,7000000,8500000,-1,External,-1,523,Serie A,135,FALSE,TRUE
+356,Elia Caprile,SSC Napoli,Cagliari Calcio,9000000,8199999,492,Serie A,135,490,Serie A,135,TRUE,TRUE
+357,Wilfred Ndidi,Leicester City,Besiktas JK,15000000,8000000,46,Premier League,39,-1,External,-1,TRUE,FALSE
+360,Nicola Zalewski,AS Roma,Inter,12000000,8000000,497,Serie A,135,505,Serie A,135,TRUE,TRUE
+361,Rodrigo Riquelme,Atlético de Madrid,Real Betis Balompié,12000000,8000000,530,La Liga,140,543,La Liga,140,TRUE,TRUE
+362,Zakaria Aboukhlal,FC Tolosa,Torino FC,12000000,8000000,96,Ligue 1,61,503,Serie A,135,TRUE,TRUE
+363,Leon Avdullahu,FC Basilea 1893,TSG 1899 Hoffenheim,10000000,8000000,-1,External,-1,167,Bundesliga,78,FALSE,TRUE
+364,Ángel Correa,Atlético de Madrid,Tigres UANL,10000000,8000000,530,La Liga,140,-1,External,-1,TRUE,FALSE
+366,Mahdi Camara,Stade Brest 29,Stade Rennes FC,9000000,8000000,106,Ligue 1,61,-1,External,-1,TRUE,FALSE
+368,Shuto Machino,Holstein Kiel,Borussia Mönchengladbach,5000000,8000000,191,Bundesliga,78,163,Bundesliga,78,TRUE,TRUE
+369,Younes Ebnoutalib,SV 07 Elversberg,Eintracht Francoforte,6000000,8000000,1660,Bundesliga,78,169,Bundesliga,78,TRUE,TRUE
+370,Oliver Sørensen,FC Midtjylland,Parma Calcio,7000000,8000000,-1,External,-1,523,Serie A,135,FALSE,TRUE
+371,Ismail Jakobs,AS Monaco,Galatasaray,7000000,8000000,91,Ligue 1,61,-1,External,-1,TRUE,FALSE
+372,Damion Downs,1.FC Colonia,FC Southampton,6000000,8000000,-1,External,-1,41,Premier League,39,FALSE,TRUE
+374,Arthur Atta,FC Metz,Udinese Calcio,8000000,8000000,112,Ligue 1,61,494,Serie A,135,TRUE,TRUE
+376,Gabriel Strefezza,Como 1907,Olympiacos Pireo,6000000,8000000,895,Serie A,135,-1,External,-1,TRUE,FALSE
+377,John Victor,Botafogo de Futebol e Regatas,Nottingham Forest,8000000,8000000,-1,External,-1,65,Premier League,39,FALSE,TRUE
+378,Samson Baidoo,Red Bull Salisburgo,RC Lens,8000000,8000000,-1,External,-1,116,Ligue 1,61,FALSE,TRUE
+379,Mamadou Sangaré,Rapid Vienna,RC Lens,6000000,8000000,-1,External,-1,116,Ligue 1,61,FALSE,TRUE
+380,Matt Turner,Nottingham Forest,Olympique Lione,2500000,8000000,65,Premier League,39,-1,External,-1,TRUE,FALSE
+381,Tani Oluwaseyi,Minnesota United FC,Villarreal CF,5000000,8000000,-1,External,-1,533,La Liga,140,FALSE,TRUE
+382,Jay Idzes,Venezia FC,US Sassuolo,7500000,8000000,517,Serie A,135,-1,External,-1,TRUE,FALSE
+383,Julian Weigl,Borussia Mönchengladbach,Al-Qadsiah FC,6000000,8000000,163,Bundesliga,78,-1,External,-1,TRUE,FALSE
+388,Marco Asensio,FC Paris Saint-Germain,Fenerbahce,20000000,7500000,85,Ligue 1,61,-1,External,-1,TRUE,FALSE
+390,Jan Bednarek,FC Southampton,FC Porto,9000000,7500000,41,Premier League,39,-1,External,-1,TRUE,FALSE
+393,Soumaïla Coulibaly,Borussia Dortmund,RC Strasburgo,8000000,7500000,165,Bundesliga,78,95,Ligue 1,61,TRUE,TRUE
+396,Jeremy Arévalo,Racing Santander,VfB Stoccarda,7000000,7500000,-1,External,-1,172,Bundesliga,78,FALSE,TRUE
+397,Pape Demba Diop,Zulte Waregem,RC Strasburgo,1000000,7500000,-1,External,-1,95,Ligue 1,61,FALSE,TRUE
+398,Torbjørn Heggem,West Bromwich Albion,Bologna FC,1200000,7500000,-1,External,-1,500,Serie A,135,FALSE,TRUE
+399,Nadir Zortea,Cagliari Calcio,Bologna FC,5000000,7500000,490,Serie A,135,500,Serie A,135,TRUE,TRUE
+402,Mariano Troilo,Club Atlético Belgrano,Parma Calcio,4000000,7200000,-1,External,-1,523,Serie A,135,FALSE,TRUE
+403,Adrien Rabiot,Olympique Marsiglia,AC Milan,25000000,7000000,-1,External,-1,489,Serie A,135,FALSE,TRUE
+404,Moses Simon,FC Nantes,Paris FC,12000000,7000000,83,Ligue 1,61,-1,External,-1,TRUE,FALSE
+406,Yacine Adli,AC Milan,Al-Shabab FC,11000000,7000000,489,Serie A,135,-1,External,-1,TRUE,FALSE
+408,Robin Gosens,1.FC Union Berlino,ACF Fiorentina,8000000,7000000,182,Bundesliga,78,502,Serie A,135,TRUE,TRUE
+409,Paxten Aaronson,Eintracht Francoforte,Colorado Rapids,8000000,7000000,169,Bundesliga,78,-1,External,-1,TRUE,FALSE
+411,David Odogu,VfL Wolfsburg,AC Milan,1500000,7000000,161,Bundesliga,78,489,Serie A,135,TRUE,TRUE
+412,Przemyslaw Frankowski,RC Lens,Galatasaray,7000000,7000000,116,Ligue 1,61,-1,External,-1,TRUE,FALSE
+417,Gessime Yassine,USL Dunkerque,RC Strasburgo,6000000,7000000,-1,External,-1,95,Ligue 1,61,FALSE,TRUE
+418,Samuel Amo-Ameyaw,FC Southampton,RC Strasburgo,4000000,7000000,41,Premier League,39,95,Ligue 1,61,TRUE,TRUE
+419,Martial Godo,FC Fulham,RC Strasburgo,600000,7000000,36,Premier League,39,95,Ligue 1,61,TRUE,TRUE
+420,Eivind Helland,SK Brann,Bologna FC,6000000,7000000,-1,External,-1,500,Serie A,135,FALSE,TRUE
+422,Félix Correia,Gil Vicente FC,LOSC Lilla,4000000,7000000,-1,External,-1,79,Ligue 1,61,FALSE,TRUE
+434,Igor Matanovic,Eintracht Francoforte,SC Friburgo,5000000,6700000,169,Bundesliga,78,160,Bundesliga,78,TRUE,TRUE
+435,Jan Ziolkowski,Legia Varsavia,AS Roma,4000000,6600000,-1,External,-1,497,Serie A,135,FALSE,TRUE
+436,Daniel Svensson,FC Nordsjaelland,Borussia Dortmund,12000000,6500000,-1,External,-1,165,Bundesliga,78,FALSE,TRUE
+437,Yehvann Diouf,Stade Reims,OGC Nizza,12000000,6500000,93,Ligue 1,61,-1,External,-1,TRUE,FALSE
+438,Félix Lemaréchal,RC Strasburgo,Club Bruges,10000000,6500000,95,Ligue 1,61,-1,External,-1,TRUE,FALSE
+439,Keita Kosugi,Djurgårdens IF,Eintracht Francoforte,4000000,6500000,-1,External,-1,169,Bundesliga,78,FALSE,TRUE
+440,Abdoulaye Ndiaye,ESTAC Troyes,Parma Calcio,4000000,6500000,-1,External,-1,523,Serie A,135,FALSE,TRUE
+443,Jeremy Agbonifo,BK Häcken,RC Lens,5000000,6500000,-1,External,-1,116,Ligue 1,61,FALSE,TRUE
+444,Nicolò Casale,SS Lazio,Bologna FC,6000000,6500000,487,Serie A,135,500,Serie A,135,TRUE,TRUE
+445,Douglas Augusto,FC Nantes,FK Krasnodar,6000000,6500000,83,Ligue 1,61,-1,External,-1,TRUE,FALSE
+452,Roberto Fernández,SC Braga,RCD Espanyol Barcellona,6000000,6200000,-1,External,-1,540,La Liga,140,FALSE,TRUE
+453,Gianluca Gaetano,SSC Napoli,Cagliari Calcio,4000000,6200000,492,Serie A,135,490,Serie A,135,TRUE,TRUE
+456,Rasmus Højlund,Manchester United,SSC Napoli,35000000,6000000,33,Premier League,39,492,Serie A,135,TRUE,TRUE
+457,Nuno Tavares,FC Arsenal,SS Lazio,25000000,6000000,42,Premier League,39,487,Serie A,135,TRUE,TRUE
+458,Carlos Soler,FC Paris Saint-Germain,Real Sociedad,18000000,6000000,85,Ligue 1,61,548,La Liga,140,TRUE,TRUE
+459,Milan Škriniar,FC Paris Saint-Germain,Fenerbahce,15000000,6000000,85,Ligue 1,61,-1,External,-1,TRUE,FALSE
+460,Bryan Gil,Tottenham Hotspur,Girona FC,15000000,6000000,47,Premier League,39,547,La Liga,140,TRUE,TRUE
+461,Rasmus Kristensen,Leeds United,Eintracht Francoforte,14000000,6000000,-1,External,-1,169,Bundesliga,78,FALSE,TRUE
+462,Tariq Lamptey,Brighton & Hove Albion,ACF Fiorentina,11000000,6000000,51,Premier League,39,502,Serie A,135,TRUE,TRUE
+463,Azzedine Ounahi,Olympique Marsiglia,Girona FC,10000000,6000000,-1,External,-1,547,La Liga,140,FALSE,TRUE
+464,Saël Kumbedi,Olympique Lione,VfL Wolfsburg,9000000,6000000,-1,External,-1,161,Bundesliga,78,FALSE,TRUE
+465,Vaclav Cerny,VfL Wolfsburg,Besiktas JK,8000000,6000000,161,Bundesliga,78,-1,External,-1,TRUE,FALSE
+466,Cuiabano,Botafogo de Futebol e Regatas,Nottingham Forest,8000000,6000000,-1,External,-1,65,Premier League,39,FALSE,TRUE
+472,Marius Broholm,Rosenborg BK,LOSC Lilla,7000000,6000000,-1,External,-1,79,Ligue 1,61,FALSE,TRUE
+474,Michael Zetterer,SV Werder Brema,Eintracht Francoforte,4500000,6000000,162,Bundesliga,78,169,Bundesliga,78,TRUE,TRUE
+478,Sebastiaan Bornauw,VfL Wolfsburg,Leeds United,6000000,6000000,161,Bundesliga,78,-1,External,-1,TRUE,FALSE
+482,Maxi Oyedele,Legia Varsavia,RC Strasburgo,4000000,6000000,-1,External,-1,95,Ligue 1,61,FALSE,TRUE
+483,Florian Thauvin,Udinese Calcio,RC Lens,5000000,6000000,494,Serie A,135,116,Ligue 1,61,TRUE,TRUE
+484,Ilaix Moriba,RB Lipsia,Celta de Vigo,6000000,6000000,173,Bundesliga,78,538,La Liga,140,TRUE,TRUE
+487,Álex Valle,FC Barcellona,Como 1907,6000000,6000000,529,La Liga,140,895,Serie A,135,TRUE,TRUE
+495,Kepa Arrizabalaga,Chelsea FC,FC Arsenal,10000000,5800000,49,Premier League,39,42,Premier League,39,TRUE,TRUE
+496,Kiliann Sildillia,SC Friburgo,PSV Eindhoven,10000000,5800000,160,Bundesliga,78,-1,External,-1,TRUE,FALSE
+497,Pierre Lees-Melou,Stade Brest 29,Paris FC,6000000,5800000,106,Ligue 1,61,-1,External,-1,TRUE,FALSE
+498,Kota Takai,Kawasaki Frontale,Tottenham Hotspur,2500000,5800000,-1,External,-1,47,Premier League,39,FALSE,TRUE

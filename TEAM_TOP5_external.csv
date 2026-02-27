@@ -1,0 +1,102 @@
+league_id,league_name,season,team_id,team_name,team_code,team_country,team_founded,venue_id,venue_name,venue_address,venue_city,venue_capacity
+135,Serie A,2024,487,SS Lazio,LAZ,Italy,1900,910,Stadio Olimpico,"Viale dei Gladiatori, 2 / Via del Foro Italico",Roma,68530
+135,Serie A,2024,489,AC Milan,MIL,Italy,1899,907,Stadio Giuseppe Meazza,Via Piccolomini 5,Milano,80018
+135,Serie A,2024,490,Cagliari Calcio,CAG,Italy,1920,12275,Unipol Domus,Via Raimondo Carta Raspi,Cagliari,16416
+135,Serie A,2024,492,SSC Napoli,NAP,Italy,1904,11904,Stadio Diego Armando Maradona,Pizzale Vincenzo Tecchio,Napoli,60240
+135,Serie A,2024,494,Udinese Calcio,UDI,Italy,1896,20416,Bluenergy Stadium,"Piazza le Repubblica Argentina, 3",Udine,25952
+135,Serie A,2024,495,Genoa CFC,GEN,Italy,1893,905,Stadio Comunale Luigi Ferraris,"Via Giovanni De Prà, 1",Genova,36703
+135,Serie A,2024,496,Juventus FC,JUV,Italy,1897,909,Allianz Stadium,Strada Comunale di Altessano 131,Torino,45666
+135,Serie A,2024,497,AS Roma,ROM,Italy,1927,910,Stadio Olimpico,"Viale dei Gladiatori, 2 / Via del Foro Italico",Roma,68530
+135,Serie A,2024,499,Atalanta,ATA,Italy,1907,879,Gewiss Stadium,Viale Giulio Cesare 18,Bergamo,21300
+135,Serie A,2024,500,Bologna FC,BOL,Italy,1909,881,Stadio Renato Dall'Ara,"Via Andrea Costa, 174",Bologna,39279
+135,Serie A,2024,502,ACF Fiorentina,FIO,Italy,1926,902,Stadio Artemio Franchi,Viale Manfredo Fanti 14,Firenze,43147
+135,Serie A,2024,503,Torino FC,TOR,Italy,1906,943,Stadio Olimpico Grande Torino,"Corso Sebastopoli 123, Santa Rita",Torino,27958
+135,Serie A,2024,504,Hellas Verona,VER,Italy,1903,890,Stadio Marc'Antonio Bentegodi,Piazzale Olimpia,Verona,39211
+135,Serie A,2024,505,Inter,INT,Italy,1908,907,Stadio Giuseppe Meazza,Via Piccolomini 5,Milano,80018
+135,Serie A,2024,511,Empoli FC,EMP,Italy,1920,20109,Stadio Carlo Castellani – Computer Gross Arena,Viale delle Olimpiadi,Empoli,16284
+135,Serie A,2024,517,Venezia FC,VEN,Italy,1907,948,Stadio Pierluigi Penzo,Isola di Sant&apos;Elena,Venezia,11150
+135,Serie A,2024,523,Parma Calcio,PAR,Italy,1913,921,Stadio Ennio Tardini,"Via Partigiani d&apos;Italia, 1",Parma,22885
+135,Serie A,2024,867,US Lecce,LEC,Italy,1908,911,Stadio Comunale Via del Mare,Viale dello Stadio,Lecce,33876
+135,Serie A,2024,895,Como 1907,COM,Italy,1907,892,Stadio Giuseppe Sinigaglia,"Via Giuseppe Sinigaglia, 3",Como,13602
+135,Serie A,2024,1579,AC Monza,MON,Italy,1912,12086,U-Power Stadium,Via Franco Tognini,Monza,18568
+39,Premier League,2024,33,Manchester United,MUN,England,1878,556,Old Trafford,Sir Matt Busby Way,Manchester,76212
+39,Premier League,2024,34,Newcastle United,NEW,England,1892,562,St. James' Park,St. James&apos; Street,Newcastle upon Tyne,52758
+39,Premier League,2024,35,AFC Bournemouth,BOU,England,1899,504,Vitality Stadium,"Dean Court, Kings Park","Bournemouth, Dorset",12000
+39,Premier League,2024,36,FC Fulham,FUL,England,1879,535,Craven Cottage,Stevenage Road,London,29589
+39,Premier League,2024,39,Wolverhampton Wanderers,WOL,England,1877,600,Molineux Stadium,Waterloo Road,"Wolverhampton, West Midlands",34624
+39,Premier League,2024,40,FC Liverpool,LIV,England,1892,550,Anfield,Anfield Road,Liverpool,61276
+39,Premier League,2024,41,FC Southampton,SOU,England,1885,585,St. Mary's Stadium,Britannia Road,"Southampton, Hampshire",32689
+39,Premier League,2024,42,FC Arsenal,ARS,England,1886,494,Emirates Stadium,Hornsey Road,London,60383
+39,Premier League,2024,45,FC Everton,EVE,England,1878,22033,Hill Dickinson Stadium,"35 Regent Road, Bramley-Moore Dock, Vauxhall","Liverpool, Merseyside",52888
+39,Premier League,2024,46,Leicester City,LEI,England,1884,547,King Power Stadium,Filbert Way,"Leicester, Leicestershire",34310
+39,Premier League,2024,47,Tottenham Hotspur,TOT,England,1882,593,Tottenham Hotspur Stadium,"Bill Nicholson Way, 748 High Road",London,62850
+39,Premier League,2024,48,West Ham United,WES,England,1895,598,London Stadium,"Marshgate Lane, Stratford",London,64472
+39,Premier League,2024,49,Chelsea FC,CHE,England,1905,519,Stamford Bridge,Fulham Road,London,41841
+39,Premier League,2024,50,Manchester City,MCI,England,1880,555,Etihad Stadium,Rowsley Street,Manchester,55097
+39,Premier League,2024,51,Brighton & Hove Albion,BRI,England,1901,508,American Express Stadium,Village Way,"Falmer, East Sussex",31872
+39,Premier League,2024,52,Crystal Palace,CRY,England,1861,525,Selhurst Park,Holmesdale Road,London,26309
+39,Premier League,2024,55,FC Brentford,BRE,England,1889,10503,Gtech Community Stadium,"166 Lionel Rd N, Brentford","Brentford, Middlesex",17250
+39,Premier League,2024,57,Ipswich Town,IPS,England,1878,545,Portman Road,Portman Road,"Ipswich, Suffolk",30311
+39,Premier League,2024,65,Nottingham Forest,NOT,England,1865,566,The City Ground,Pavilion Road,"Nottingham, Nottinghamshire",30576
+39,Premier League,2024,66,Aston Villa,AST,England,1874,495,Villa Park,Trinity Road,Birmingham,42824
+140,La Liga,2024,529,FC Barcellona,BAR,Spain,1899,19939,Estadi Olímpic Lluís Companys,Carrer de l&apos;Estadi,Barcelona,55926
+140,La Liga,2024,530,Atlético de Madrid,MAD,Spain,1903,19217,Estádio Cívitas Metropolitano,Rosas,Madrid,70460
+140,La Liga,2024,531,Athletic Bilbao,BIL,Spain,1898,1460,San Mamés Barria,Rafael Moreno Pitxitxi Kalea,Bilbao,53289
+140,La Liga,2024,532,Valencia CF,VAL,Spain,1919,1497,Estadio de Mestalla,Avenida de Suecia,Valencia,55000
+140,La Liga,2024,533,Villarreal CF,VIL,Spain,1923,1498,Estadio de la Cerámica,Plaza Labrador,Villarreal,24500
+140,La Liga,2024,534,UD Las Palmas,PAL,Spain,1949,1481,Estadio de Gran Canaria,Avenida Pío XII 29,Las Palmas de Gran Canaria,32392
+140,La Liga,2024,536,Siviglia FC,SEV,Spain,1890,1494,Estadio Ramón Sánchez Pizjuán,Avenida de Eduardo Dato,Sevilla,48649
+140,La Liga,2024,537,CD Leganés,LEG,Spain,1928,1464,Estadio Municipal de Butarque,Calle Arquitectura,Leganés,12450
+140,La Liga,2024,538,Celta de Vigo,CEL,Spain,1923,1467,Abanca-Balaídos,Avenida de Balaídos,Vigo,31800
+140,La Liga,2024,540,RCD Espanyol Barcellona,ESP,Spain,1900,20421,Stage Front Stadium,Avenida Baix Llobregat 100,Cornella de Llobregat,40423
+140,La Liga,2024,541,Real Madrid,REA,Spain,1902,1456,Estadio Santiago Bernabéu,"Avenida de Concha Espina 1, Chamartín",Madrid,85454
+140,La Liga,2024,542,Deportivo Alavés,ALA,Spain,1921,1470,Estadio de Mendizorroza,Paseo de Cervantes,Vitoria-Gasteiz,19840
+140,La Liga,2024,543,Real Betis Balompié,BET,Spain,1907,1489,Estadio Benito Villamarín,Avenida de Heliópolis,Sevilla,60721
+140,La Liga,2024,546,Getafe CF,GET,Spain,1983,20422,Estadio Coliseum,Avenida de Teresa de Calcuta,Getafe,17393
+140,La Liga,2024,547,Girona FC,GIR,Spain,1930,1478,Estadi Municipal de Montilivi,Avenida Montlivi 141,Girona,14500
+140,La Liga,2024,548,Real Sociedad,RSO,Spain,1909,1491,Reale Arena,Paseo de Anoeta 1,Donostia-San Sebastián,40000
+140,La Liga,2024,720,Real Valladolid CF,VAL,Spain,1928,1492,Estadio Municipal José Zorrilla,Avenida del Mundial 82,Valladolid,26512
+140,La Liga,2024,727,CA Osasuna,OSA,Spain,1920,1486,Estadio El Sadar,Carretera El Sadar,Iruñea,23576
+140,La Liga,2024,728,Rayo Vallecano,RAY,Spain,1924,1488,Estadio de Vallecas,Calle Payaso Fofó,Madrid,15500
+140,La Liga,2024,798,Mallorca,MAL,Spain,1916,19940,Estadi Mallorca Son Moix,Camí dels Reis,Palma de Mallorca,23142
+78,Bundesliga,2024,157,FC Bayern Monaco,BAY,Germany,1900,20732,Fußball Arena München,Werner-Heisenberg-Allee 25,München,75024
+78,Bundesliga,2024,160,SC Friburgo,FRE,Germany,1904,12717,Europa-Park Stadion,Achim-Stocker-Straße 1,Freiburg im Breisgau,34700
+78,Bundesliga,2024,161,VfL Wolfsburg,WOL,Germany,1945,752,Volkswagen Arena,In den Allerwiesen 1,Wolfsburg,30000
+78,Bundesliga,2024,162,SV Werder Brema,WER,Germany,1899,755,wohninvest WESERSTADION,Franz-Böhmert-Straße 1c,Bremen,42358
+78,Bundesliga,2024,163,Borussia Mönchengladbach,MOE,Germany,1900,20471,BORUSSIA-PARK,Hennes-Weisweiler-Allee 1,Mönchengladbach,54057
+78,Bundesliga,2024,164,Mainz 05,MAI,Germany,1905,11899,MEWA ARENA,Eugen-Salomon-Straße 1,Mainz,34034
+78,Bundesliga,2024,165,Borussia Dortmund,DOR,Germany,1909,20733,BVB Stadion Dortmund,Strobelalle 50,Dortmund,81365
+78,Bundesliga,2024,167,TSG 1899 Hoffenheim,HOF,Germany,1899,724,PreZero Arena,Dietmar-Hopp-Straße 1,Sinsheim,30164
+78,Bundesliga,2024,168,Bayer 04 Leverkusen,BAY,Germany,1904,699,BayArena,Bismarckstr. 122-124,Leverkusen,30210
+78,Bundesliga,2024,169,Eintracht Francoforte,EIN,Germany,1899,20734,Frankfurt Arena,Mörfelder Landstr. 362,Frankfurt am Main,58000
+78,Bundesliga,2024,170,Augsburg,AUG,Germany,1907,698,WWK Arena,Bürgermeister Ulrich-Straße 90,Augsburg,30662
+78,Bundesliga,2024,172,VfB Stoccarda,STU,Germany,1893,20739,Stuttgart Arena,Mercedesstrasse 87,Stuttgart,60469
+78,Bundesliga,2024,173,RB Lipsia,LEI,Germany,2009,20737,Leipzig Stadium,Am Sportforum 3,Leipzig,47069
+78,Bundesliga,2024,176,Bochum,BOC,Germany,1848,751,Vonovia Ruhrstadion,Castropher Straße 145,Bochum,27599
+78,Bundesliga,2024,180,1.FC Heidenheim 1846,HEI,Germany,1946,723,Voith-Arena,Schloßhaustraße 160,Heidenheim an der Brenz,15000
+78,Bundesliga,2024,182,1.FC Union Berlino,UNI,Germany,1966,748,Stadion An der Alten Försterei,"Hämmerlingstraße 80-88, Köpenick",Berlin,22467
+78,Bundesliga,2024,186,St. Pauli,PAU,Germany,1910,745,Millerntor-Stadion,Harald-Stender-Platz 1,Hamburg,29564
+78,Bundesliga,2024,191,Holstein Kiel,HOL,Germany,1900,725,Holstein-Stadion,Westring 501,Kiel,15034
+78,Bundesliga,2024,1660,SV 07 Elversberg,ELV,Germany,1907,710,URSAPHARM-Arena an der Kaiserlinde,Lindenstraße 7,Spiesen-Elversberg,11150
+61,Ligue 1,2024,77,Angers SCO,ANG,France,1919,634,Stade Raymond-Kopa,"73, boulevard Pierre de Coubertin",Angers,19000
+61,Ligue 1,2024,79,LOSC Lilla,LIL,France,1944,19207,Decathlon Arena – Stade Pierre-Mauroy,"261, Boulevard de Tournai, l&apos;Hôtel de Ville",Villeneuve d&apos;Ascq,50083
+61,Ligue 1,2024,80,Olympique Lione,LYO,France,1950,666,Groupama Stadium,Chemin du Montout,Décines-Charpieu,61556
+61,Ligue 1,2024,81,"Olympique Marsiglia
+",MAR,France,1899,12678,Stade Orange Vélodrome,"3, boulevard Michelet",Marseille,67394
+61,Ligue 1,2024,82,Montpellier,MON,France,1974,20107,Stade de la Mosson-Mondial 98,Avenue de Heidelberg,Montpellier,32939
+61,Ligue 1,2024,83,FC Nantes,NAN,France,1943,662,Stade de la Beaujoire - Louis Fonteneau,"5, boulevard de la Beaujoire",Nantes,38285
+61,Ligue 1,2024,84,"OGC Nizza
+",NIC,France,1904,663,Allianz Riviera,Boulevard des Jardiniers,Nice,35624
+61,Ligue 1,2024,85,FC Paris Saint-Germain,PAR,France,1970,671,Parc des Princes,"24, rue du Commandant Guilbaud",Paris,47929
+61,Ligue 1,2024,91,AS Monaco,MON,France,1919,20470,Stade Louis-II,"7, avenue des Castelans",Monaco,18523
+61,Ligue 1,2024,93,Stade Reims,REI,France,1909,22707,Stade Auguste-Delaune,"33, Chaussée Bocquaine",Reims,21684
+61,Ligue 1,2024,94,Stade Rennes FC,REN,France,1901,680,Roazhon Park,"111, route de Lorient",Rennes,31127
+61,Ligue 1,2024,95,RC Strasburgo,STR,France,1906,681,Stade de la Meinau,"12, rue de l&apos;Extenwoerth",Strasbourg,26109
+61,Ligue 1,2024,96,FC Tolosa,TOU,France,1937,682,Stadium de Toulouse,"1, allée Gabriel Biènés",Toulouse,33150
+61,Ligue 1,2024,106,Stade Brest 29,BRE,France,1950,641,Stade Francis-Le Blé,"26, rue de Quimper",Brest,15931
+61,Ligue 1,2024,108,Auxerre,AUX,France,1905,636,Stade de l'Abbé Deschamps,Route de Vaux,Auxerre,23467
+61,Ligue 1,2024,111,Le Havre,HAV,France,1872,652,Stade Océane,Boulevard de Léningrad,Le Havre,25178
+61,Ligue 1,2024,112,FC Metz,MET,France,1932,658,Stade Saint-Symphorien,"3, allée Saint-Symphorien",Longeville-lès-Metz,30000
+61,Ligue 1,2024,116,RC Lens,LEN,France,1906,654,Stade Bollaert-Delelis,"83, rue Maurice-Carton",Lens,41233
+61,Ligue 1,2024,1063,Saint-Etienne,ETI,France,1920,676,Stade Geoffroy-Guichard,"14, rue Pierre et Paul Guichard",Saint-Ètienne,41965
+-1,External League,2024,-1,External Team,EXT,External,,,,,,

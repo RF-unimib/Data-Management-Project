@@ -1,0 +1,501 @@
+player_name;from_club;to_club;market_value_eur;transfer_fee_eur
+Alexander Isak;Newcastle United;FC Liverpool;120000000;145000000
+Florian Wirtz;Bayer 04 Leverkusen;FC Liverpool;140000000;125000000
+Hugo Ekitiké;Eintracht Francoforte;FC Liverpool;75000000;95000000
+Benjamin Sesko;RB Lipsia;Manchester United;70000000;76500000
+Victor Osimhen;SSC Napoli;Galatasaray;70000000;75000000
+Nick Woltemade;VfB Stoccarda;Newcastle United;30000000;75000000
+Bryan Mbeumo;FC Brentford;Manchester United;55000000;75000000
+Matheus Cunha;Wolverhampton Wanderers;Manchester United;60000000;74200000
+Antoine Semenyo;AFC Bournemouth;Manchester City;65000000;72000000
+Martín Zubimendi;Real Sociedad;FC Arsenal;60000000;70000000
+Luis Díaz;FC Liverpool;FC Bayern Monaco;70000000;70000000
+Eberechi Eze;Crystal Palace;FC Arsenal;55000000;69300000
+Mateo Retegui;Atalanta;Al-Qadsiah FC;45000000;68250000
+Viktor Gyökeres;Sporting CP;FC Arsenal;75000000;66900000
+Xavi Simons;RB Lipsia;Tottenham Hotspur;70000000;65000000
+Mohammed Kudus;West Ham United;Tottenham Hotspur;45000000;63800000
+João Pedro;Brighton & Hove Albion;Chelsea FC;50000000;63700000
+Ilya Zabarnyi;AFC Bournemouth;FC Paris Saint-Germain;42000000;63000000
+Dean Huijsen;AFC Bournemouth;Real Madrid;60000000;62500000
+Anthony Elanga;Nottingham Forest;Newcastle United;42000000;61400000
+Yoane Wissa;FC Brentford;Newcastle United;32000000;57700000
+Jamie Gittens;Borussia Dortmund;Chelsea FC;50000000;56000000
+Noni Madueke;Chelsea FC;FC Arsenal;40000000;56000000
+Tijjani Reijnders;AC Milan;Manchester City;50000000;54900000
+Darwin Núñez;FC Liverpool;Al-Hilal SFC;45000000;53000000
+Álvaro Carreras;Benfica Lisbona;Real Madrid;35000000;50000000
+Milos Kerkez;AFC Bournemouth;FC Liverpool;45000000;46900000
+Alejandro Garnacho;Manchester United;Chelsea FC;45000000;46200000
+Jacob Ramsey;Aston Villa;Newcastle United;32000000;45150000
+Estêvão;SE Palmeiras;Chelsea FC;60000000;45000000
+Franco Mastantuono;CA River Plate;Real Madrid;30000000;45000000
+Jorrel Hato;Ajax Amsterdam;Chelsea FC;35000000;44180000
+Mateus Fernandes;FC Southampton;West Ham United;15000000;44000000
+Omari Hutchinson;Ipswich Town;Nottingham Forest;22000000;43400000
+Dango Ouattara;AFC Bournemouth;FC Brentford;28000000;42800000
+Álex Baena;Villarreal CF;Atlético de Madrid;55000000;42000000
+Dan Ndoye;Bologna FC;Nottingham Forest;35000000;42000000
+Tyler Dibling;FC Southampton;FC Everton;25000000;40500000
+Jeremie Frimpong;Bayer 04 Leverkusen;FC Liverpool;50000000;40000000
+Conor Gallagher;Atlético de Madrid;Tottenham Hotspur;35000000;40000000
+Jean-Clair Todibo;OGC Nizza;West Ham United;25000000;40000000
+Lucas Chevalier;LOSC Lilla;FC Paris Saint-Germain;30000000;40000000
+Brennan Johnson;Tottenham Hotspur;Crystal Palace;35000000;40000000
+Kevin;Shakhtar Donetsk;FC Fulham;12000000;40000000
+Christopher Nkunku;Chelsea FC;AC Milan;35000000;37000000
+Rayan Aït-Nouri;Wolverhampton Wanderers;Manchester City;35000000;36800000
+Rayan Cherki;Olympique Lione;Manchester City;45000000;36500000
+Ardon Jashari;Club Bruges;AC Milan;32000000;36000000
+Liam Delap;Ipswich Town;Chelsea FC;40000000;35500000
+Jarell Quansah;FC Liverpool;Bayer 04 Leverkusen;20000000;35000000
+Malik Tillman;PSV Eindhoven;Bayer 04 Leverkusen;32000000;35000000
+Mathys Tel;FC Bayern Monaco;Tottenham Hotspur;35000000;35000000
+Dilane Bakwa;RC Strasburgo;Nottingham Forest;25000000;35000000
+Malick Thiaw;AC Milan;Newcastle United;18000000;35000000
+Bafodé Diakité;LOSC Lilla;AFC Bournemouth;28000000;35000000
+Charalampos Kostoulas;Olympiacos Pireo;Brighton & Hove Albion;12000000;35000000
+Mohamed Simakan;RB Lipsia;Al-Nassr FC;23000000;35000000
+Eliesse Ben Seghir;AS Monaco;Bayer 04 Leverkusen;28000000;32000000
+Francisco Conceição;FC Porto;Juventus FC;28000000;32000000
+Roger Fernandes;SC Braga;Al-Ittihad Club;22000000;32000000
+Habib Diarra;RC Strasburgo;AFC Sunderland;20000000;31500000
+James Trafford;FC Burnley;Manchester City;22000000;31200000
+Giovanni Leoni;Parma Calcio;FC Liverpool;18000000;31000000
+Georges Mikautadze;Olympique Lione;Villarreal CF;22000000;31000000
+Sam Beukema;Bologna FC;SSC Napoli;28000000;31000000
+Wilfried Singo;AS Monaco;Galatasaray;25000000;30770000
+Jobe Bellingham;AFC Sunderland;Borussia Dortmund;22000000;30500000
+Gianluigi Donnarumma;FC Paris Saint-Germain;Manchester City;40000000;30000000
+Igor Paixão;Feyenoord Rotterdam;Olympique Marsiglia;35000000;30000000
+Enzo Millot;VfB Stoccarda;Al-Ahli SFC;35000000;30000000
+Thierno Barry;Villarreal CF;FC Everton;20000000;30000000
+Evann Guessand;OGC Nizza;Aston Villa;25000000;30000000
+Arnaud Kalimuendo;Stade Rennes FC;Nottingham Forest;22000000;30000000
+Yéremy Pino;Villarreal CF;Crystal Palace;30000000;30000000
+João Félix;Chelsea FC;Al-Nassr FC;20000000;30000000
+Taty Castellanos;SS Lazio;West Ham United;25000000;29000000
+Djordje Petrovic;Chelsea FC;AFC Bournemouth;20000000;28900000
+Lesley Ugochukwu;Chelsea FC;FC Burnley;18000000;28700000
+Kiernan Dewsbury-Hall;Chelsea FC;FC Everton;20000000;28650000
+Nico González;ACF Fiorentina;Juventus FC;24000000;28100000
+Mattéo Guendouzi;SS Lazio;Fenerbahce;28000000;28000000
+Uğurcan Çakır;Trabzonspor;Galatasaray;9500000;27500000
+Jørgen Strand Larsen;Celta de Vigo;Wolverhampton Wanderers;30000000;27000000
+Richard Ríos;SE Palmeiras;Benfica Lisbona;16000000;27000000
+Gerson;Zenit San Pietroburgo;Cruzeiro Esporte Clube;18000000;27000000
+Dávid Hancko;Feyenoord Rotterdam;Atlético de Madrid;30000000;26000000
+Tolu Arokodare;KRC Genk;Wolverhampton Wanderers;18000000;26000000
+Lorenzo Lucca;Udinese Calcio;SSC Napoli;25000000;26000000
+James McAtee;Manchester City;Nottingham Forest;20000000;25500000
+Theo Hernández;AC Milan;Al-Hilal SFC;35000000;25000000
+Kingsley Coman;FC Bayern Monaco;Al-Nassr FC;30000000;25000000
+Wesley;Clube Regatas Flamengo;AS Roma;20000000;25000000
+Loïc Badé;Siviglia FC;Bayer 04 Leverkusen;25000000;25000000
+Equi Fernández;Al-Qadsiah FC;Bayer 04 Leverkusen;12000000;25000000
+Joan García;RCD Espanyol Barcellona;FC Barcellona;25000000;25000000
+Kevin Danso;RC Lens;Tottenham Hotspur;25000000;25000000
+Roberto Piccoli;Cagliari Calcio;ACF Fiorentina;12000000;25000000
+Nikola Krstović;US Lecce;Atalanta;15000000;25000000
+Gerson;Clube Regatas Flamengo;Zenit San Pietroburgo;25000000;25000000
+Noa Lang;PSV Eindhoven;SSC Napoli;25000000;25000000
+Valentin Atangana;Stade Reims;Al-Ahli SFC;10000000;25000000
+Renato Veiga;Chelsea FC;Villarreal CF;25000000;24500000
+Simon Adingra;Brighton & Hove Albion;AFC Sunderland;28000000;24400000
+Johnny Cardoso;Real Betis Balompié;Atlético de Madrid;25000000;24000000
+Conrad Harder;Sporting CP;RB Lipsia;24000000;24000000
+Neil El Aynaoui;RC Lens;AS Roma;15000000;23500000
+Ben Gannon-Doak;FC Liverpool;AFC Bournemouth;14000000;23200000
+Marc Guéhi;Crystal Palace;Manchester City;55000000;23000000
+Samuele Ricci;Torino FC;AC Milan;30000000;23000000
+Danilo;Nottingham Forest;Botafogo de Futebol e Regatas;28000000;23000000
+Ange-Yoan Bonny;Parma Calcio;Inter;20000000;23000000
+Nayef Aguerd;West Ham United;Olympique Marsiglia;18000000;23000000
+Enzo Le Fée;AS Roma;AFC Sunderland;18000000;23000000
+Pablo;Gil Vicente FC;West Ham United;5000000;23000000
+Fer López;Celta de Vigo;Wolverhampton Wanderers;5000000;23000000
+Jaydee Canvot;FC Tolosa;Crystal Palace;4000000;23000000
+Armando Broja;Chelsea FC;FC Burnley;12000000;23000000
+Luis Henrique;Olympique Marsiglia;Inter;25000000;22800000
+Franjo Ivanović;Union Saint-Gilloise;Benfica Lisbona;13000000;22800000
+Jesús Rodríguez;Real Betis Balompié;Como 1907;30000000;22500000
+Kerem Aktürkoğlu;Benfica Lisbona;Fenerbahce;24000000;22500000
+Fábio Silva;Wolverhampton Wanderers;Borussia Dortmund;20000000;22500000
+Ladislav Krejci;Girona FC;Wolverhampton Wanderers;12000000;22500000
+Dário Essugo;Sporting CP;Chelsea FC;20000000;22270000
+Luis Suárez;UD Almería;Sporting CP;8000000;22200000
+Antony;Manchester United;Real Betis Balompié;35000000;22000000
+Giacomo Raspadori;SSC Napoli;Atlético de Madrid;25000000;22000000
+Robinio Vaz;Olympique Marsiglia;AS Roma;10000000;22000000
+Fotis Ioannidis;Panathinaikos FC;Sporting CP;15000000;22000000
+Samuel Lino;Atlético de Madrid;Clube Regatas Flamengo;22000000;22000000
+Giacomo Raspadori;Atlético de Madrid;Atalanta;22000000;22000000
+Yusuf Akçiçek;Fenerbahce;Al-Hilal SFC;12000000;22000000
+Heung-min Son;Tottenham Hotspur;Los Angeles FC;20000000;22000000
+El Hadji Malick Diouf;SK Slavia Praga;West Ham United;18000000;22000000
+Jonathan Burkardt;1.FSV Magonza 05;Eintracht Francoforte;35000000;21000000
+Thiago Almada;Botafogo de Futebol e Regatas;Atlético de Madrid;25000000;21000000
+Ritsu Doan;SC Friburgo;Eintracht Francoforte;25000000;21000000
+Senne Lammens;Royal Antwerp FC;Manchester United;9000000;21000000
+Amine Adli;Bayer 04 Leverkusen;AFC Bournemouth;18000000;21000000
+Mads Hermansen;Leicester City;West Ham United;15000000;20800000
+Gedson Fernandes;Besiktas JK;Spartak Mosca;18000000;20780000
+Odilon Kossounou;Bayer 04 Leverkusen;Atalanta;25000000;20000000
+Koni De Winter;Genoa CFC;AC Milan;22000000;20000000
+Brian Brobbey;Ajax Amsterdam;AFC Sunderland;22000000;20000000
+Arthur Vermeeren;Atlético de Madrid;RB Lipsia;22000000;20000000
+Yan Couto;Manchester City;Borussia Dortmund;20000000;20000000
+Carney Chukwuemeka;Chelsea FC;Borussia Dortmund;18000000;20000000
+Andy Diouf;RC Lens;Inter;15000000;20000000
+Chemsdine Talbi;Club Bruges;AFC Sunderland;8000000;20000000
+Dodi Lukébakio;Siviglia FC;Benfica Lisbona;20000000;20000000
+Anton Stach;TSG 1899 Hoffenheim;Leeds United;14000000;20000000
+Victor Froholdt;FC Copenhagen;FC Porto;12000000;20000000
+Antoni Milambo;Feyenoord Rotterdam;FC Brentford;18000000;20000000
+Maxim De Cuyper;Club Bruges;Brighton & Hove Albion;16000000;20000000
+Yan Diomande;CD Leganés;RB Lipsia;1500000;20000000
+Rômulo;Göztepe;RB Lipsia;11000000;20000000
+Nathan Zézé;FC Nantes;NEOM SC;15000000;20000000
+Luciano Rodríguez;Esporte Clube Bahia;NEOM SC;7000000;20000000
+Sindre Walle Egeli;FC Nordsjaelland;Ipswich Town;15000000;20000000
+Noah Okafor;AC Milan;Leeds United;13000000;19000000
+Igor Jesus;Botafogo de Futebol e Regatas;Nottingham Forest;15000000;19000000
+Nicolas Kühn;Celtic Glasgow;Como 1907;12000000;19000000
+Johan Bakayoko;PSV Eindhoven;RB Lipsia;30000000;18000000
+Martin Baturina;GNK Dinamo Zagabria;Como 1907;22000000;18000000
+Miguel Gutiérrez;Girona FC;SSC Napoli;20000000;18000000
+Dorgeles Nene;Red Bull Salisburgo;Fenerbahce;12000000;18000000
+Jaka Bijol;Udinese Calcio;Leeds United;18000000;18000000
+Michael Kayode;ACF Fiorentina;FC Brentford;18000000;17500000
+Lloyd Kelly;Newcastle United;Juventus FC;16000000;17200000
+Pervis Estupiñán;Brighton & Hove Albion;AC Milan;30000000;17000000
+Nicolò Rovella;Juventus FC;SS Lazio;30000000;17000000
+Matteo Ruggeri;Atalanta;Atlético de Madrid;16000000;17000000
+Noah Sadiki;Union Saint-Gilloise;AFC Sunderland;12000000;17000000
+Soungoutou Magassa;AS Monaco;West Ham United;12000000;17000000
+Jhon Arias;Fluminense Football Club;Wolverhampton Wanderers;17000000;17000000
+Joaquín Panichelli;Deportivo Alavés;RC Strasburgo;7000000;17000000
+Kamaldeen Sulemana;FC Southampton;Atalanta;13000000;17000000
+Nicola Zalewski;Inter;Atalanta;12000000;17000000
+Jonathan Rowe;Olympique Marsiglia;Bologna FC;12000000;17000000
+Otávio;FC Porto;Paris FC;10000000;17000000
+Christopher Bonsu Baah;KRC Genk;Al-Qadsiah FC;7500000;17000000
+Honest Ahanor;Genoa CFC;Atalanta;5000000;17000000
+Kenneth Taylor;Ajax Amsterdam;SS Lazio;23000000;16850000
+Nicolas Jackson;Chelsea FC;FC Bayern Monaco;50000000;16500000
+Alberto Moleiro;UD Las Palmas;Villarreal CF;25000000;16000000
+Marc Pubill;UD Almería;Atlético de Madrid;4000000;16000000
+Lucas Perri;Olympique Lione;Leeds United;10000000;16000000
+Mahamadou Doumbia;Royal Antwerp FC;Al-Ittihad Club;9000000;16000000
+Ezechiel Banzuzi;Oud-Heverlee Leuven;RB Lipsia;13000000;16000000
+Ruben van Bommel;AZ Alkmaar;PSV Eindhoven;8000000;15800000
+Gabriel Carvalho;Sport Club Internacional;Al-Qadsiah FC;12000000;15600000
+Edon Zhegrova;LOSC Lilla;Juventus FC;25000000;15500000
+Loum Tchaouna;SS Lazio;FC Burnley;10000000;15150000
+Cristhian Mosquera;Valencia CF;FC Arsenal;30000000;15000000
+Marcin Bulka;OGC Nizza;NEOM SC;20000000;15000000
+Paul Wanner;FC Bayern Monaco;PSV Eindhoven;18000000;15000000
+Gabri Veiga;Al-Ahli SFC;FC Porto;18000000;15000000
+Vanja Milinković-Savić;Torino FC;SSC Napoli;16000000;15000000
+Carlos Alcaraz;Clube Regatas Flamengo;FC Everton;14000000;15000000
+Badredine Bouanani;OGC Nizza;VfB Stoccarda;7000000;15000000
+Vini Souza;Sheffield United;VfL Wolfsburg;15000000;15000000
+Souza;Santos FC;Tottenham Hotspur;5000000;15000000
+Sverre Nypan;Rosenborg BK;Manchester City;15000000;15000000
+Granit Xhaka;Bayer 04 Leverkusen;AFC Sunderland;12000000;15000000
+Simon Sohm;Parma Calcio;ACF Fiorentina;5000000;15000000
+Lucas Høgsberg;FC Nordsjaelland;RC Strasburgo;3500000;15000000
+Alberto Costa;Juventus FC;FC Porto;10000000;15000000
+Veljko Milosavljevic;Stella Rossa Belgrado;AFC Bournemouth;1000000;15000000
+Vladyslav Vanat;Dynamo Kyiv;Girona FC;15000000;15000000
+Tuta;Eintracht Francoforte;Al-Duhail SC;15000000;15000000
+Rodrigo De Paul;Atlético de Madrid;Inter Miami CF;15000000;15000000
+Caoimhín Kelleher;FC Liverpool;FC Brentford;20000000;14800000
+Lazar Samardžić;Udinese Calcio;Atalanta;17000000;14800000
+Mohamed Amoura;Union Saint-Gilloise;VfL Wolfsburg;32000000;14750000
+Oscar Gloukh;Red Bull Salisburgo;Ajax Amsterdam;20000000;14750000
+Petar Sučić;GNK Dinamo Zagabria;Inter;14000000;14600000
+Jonathan Rowe;Norwich City;Olympique Marsiglia;12000000;14500000
+Mathis Amougou;Chelsea FC;RC Strasburgo;10000000;14500000
+Pierre Kalulu;AC Milan;Juventus FC;28000000;14300000
+Michele Di Gregorio;AC Monza;Juventus FC;18000000;14300000
+Mamadou Sarr;RC Strasburgo;Chelsea FC;20000000;14000000
+Andrija Maksimovic;Stella Rossa Belgrado;RB Lipsia;15000000;14000000
+Luís Guilherme;West Ham United;Sporting CP;10000000;14000000
+Jayden Addai;AZ Alkmaar;Como 1907;1500000;14000000
+Bashir Humphreys;Chelsea FC;FC Burnley;7000000;14000000
+Finn Azaz;FC Middlesbrough;FC Southampton;16000000;13900000
+Kasey McAteer;Leicester City;Ipswich Town;2000000;13900000
+Sean Longstaff;Newcastle United;Leeds United;20000000;13800000
+Pierre-Emile Højbjerg;Tottenham Hotspur;Olympique Marsiglia;20000000;13500000
+Nicolò Fagioli;Juventus FC;ACF Fiorentina;18000000;13500000
+Adrien Truffert;Stade Rennes FC;AFC Bournemouth;15000000;13500000
+Estéban Lepaul;Angers SCO;Stade Rennes FC;7000000;13500000
+Amadou Koné;Stade Reims;NEOM SC;4000000;13330000
+Borja Sainz;Norwich City;FC Porto;14000000;13300000
+Nehuén Pérez;Udinese Calcio;FC Porto;13000000;13300000
+Albert Gudmundsson;Genoa CFC;ACF Fiorentina;18000000;13000000
+Quentin Merlin;Olympique Marsiglia;Stade Rennes FC;15000000;13000000
+Tiago Tomás;VfL Wolfsburg;VfB Stoccarda;12000000;13000000
+Breel Embolo;AS Monaco;Stade Rennes FC;12000000;13000000
+Petar Ratkov;Red Bull Salisburgo;SS Lazio;7000000;13000000
+Nicolò Savona;Juventus FC;Nottingham Forest;12000000;13000000
+Máximo Perrone;Manchester City;Como 1907;12000000;13000000
+João Mário;FC Porto;Juventus FC;10000000;12600000
+Jackson Tchatchoua;Hellas Verona;Wolverhampton Wanderers;8000000;12500000
+Jorge Carrascal;Dinamo Mosca;Clube Regatas Flamengo;7000000;12500000
+Roberto Piccoli;Atalanta;Cagliari Calcio;12000000;12500000
+Ramón Sosa;Nottingham Forest;SE Palmeiras;12000000;12500000
+Sofyan Amrabat;ACF Fiorentina;Fenerbahce;17000000;12000000
+Jair Cunha;Botafogo de Futebol e Regatas;Nottingham Forest;13000000;12000000
+Ibrahim Maza;Hertha BSC;Bayer 04 Leverkusen;12000000;12000000
+Lorenz Assignon;Stade Rennes FC;VfB Stoccarda;9000000;12000000
+Caspar Jander;1.FC Norimberga;FC Southampton;7000000;12000000
+Lilian Brassier;Stade Brest 29;Stade Rennes FC;10000000;12000000
+Nordi Mukiele;FC Paris Saint-Germain;AFC Sunderland;10000000;12000000
+Amar Dedić;Red Bull Salisburgo;Benfica Lisbona;12000000;12000000
+Georgios Vagiannidis;Panathinaikos FC;Sporting CP;8000000;12000000
+Brian Madjo;FC Metz;Aston Villa;4000000;12000000
+Arthur Cabral;Benfica Lisbona;Botafogo de Futebol e Regatas;10000000;12000000
+David Møller Wolfe;AZ Alkmaar;Wolverhampton Wanderers;9000000;12000000
+Jesús Areso;CA Osasuna;Athletic Bilbao;12000000;12000000
+Luca Meirelles;Santos FC;Shakhtar Donetsk;1500000;12000000
+Alex Tóth;Ferencvárosi TC;AFC Bournemouth;8000000;12000000
+Pau Víctor;FC Barcellona;SC Braga;4000000;12000000
+Tom Watson;AFC Sunderland;Brighton & Hove Albion;8000000;12000000
+Saïd Benrahma;Olympique Lione;NEOM SC;10000000;12000000
+Nelson Deossa;CF Monterrey;Real Betis Balompié;6000000;11700000
+Christian Nørgaard;FC Brentford;FC Arsenal;11000000;11600000
+Omar Alderete;Getafe CF;AFC Sunderland;8000000;11600000
+Gabriel Gudmundsson;LOSC Lilla;Leeds United;7000000;11600000
+Musab Al-Juwayr;Al-Hilal SFC;Al-Qadsiah FC;4000000;11520000
+Azor Matusiwa;Stade Rennes FC;Ipswich Town;8000000;11500000
+Hamza Igamane;Glasgow Rangers;LOSC Lilla;7000000;11500000
+Mark McGuinness;Luton Town;Sheffield United;7000000;11500000
+Ederson;Manchester City;Fenerbahce;20000000;11000000
+Yangel Herrera;Girona FC;Real Sociedad;15000000;11000000
+Luka Vuskovic;HNK Hajduk Spalato;Tottenham Hotspur;12000000;11000000
+Raúl Moro;Real Valladolid CF;Ajax Amsterdam;7500000;11000000
+Martin Vitík;AC Sparta Praga;Bologna FC;11000000;11000000
+Mario Dorgeles;FC Nordsjaelland;SC Braga;4000000;11000000
+Diego Coppola;Hellas Verona;Brighton & Hove Albion;10000000;11000000
+Mark Flekken;FC Brentford;Bayer 04 Leverkusen;10000000;11000000
+Ahmed Al-Julaydan;Al-Fateh SC;Al-Ittihad Club;300000;10900000
+Ko Itakura;Borussia Mönchengladbach;Ajax Amsterdam;12000000;10500000
+Christos Zafeiris;SK Slavia Praga;PAOK Salonicco;11000000;10500000
+Robin Roefs;NEC Nijmegen;AFC Sunderland;4000000;10500000
+Andrew Omobamidele;Nottingham Forest;RC Strasburgo;8000000;10500000
+Allan Saint-Maximin;Al-Ahli SFC;CF América;13000000;10300000
+José Paradela;Club Necaxa;CD Cruz Azul;7000000;10270000
+Vitão;Sport Club Internacional;Clube Regatas Flamengo;10000000;10200000
+Trent Alexander-Arnold;FC Liverpool;Real Madrid;75000000;10000000
+Andreas Pereira;FC Fulham;SE Palmeiras;18000000;10000000
+Sem Steijn;FC Twente Enschede;Feyenoord Rotterdam;16000000;10000000
+Aymeric Laporte;Al-Nassr FC;Athletic Bilbao;15000000;10000000
+Samuel Mbangula;Juventus FC;SV Werder Brema;14000000;10000000
+Quilindschy Hartman;Feyenoord Rotterdam;FC Burnley;14000000;10000000
+Kasper Dolberg;RSC Anderlecht;Ajax Amsterdam;13000000;10000000
+Benedict Hollerbach;1.FC Union Berlino;1.FSV Magonza 05;12000000;10000000
+Valentín Barco;Brighton & Hove Albion;RC Strasburgo;12000000;10000000
+Oskar Pietuszewski;Jagiellonia Bialystok;FC Porto;12000000;10000000
+Marcus Edwards;Sporting CP;FC Burnley;12000000;10000000
+Zachary Athekame;BSC Young Boys;AC Milan;5000000;10000000
+Ernest Poku;AZ Alkmaar;Bayer 04 Leverkusen;4000000;10000000
+Yuito Suzuki;Bröndby IF;SC Friburgo;10000000;10000000
+Stanis Idumbo;Siviglia FC;AS Monaco;2500000;10000000
+Alysson;Grêmio Porto Alegrense;Aston Villa;8000000;10000000
+Isak Jansson;Rapid Vienna;OGC Nizza;3500000;10000000
+Jacopo Fazzini;Empoli FC;ACF Fiorentina;10000000;10000000
+Kendry Páez;Independiente del Valle;Chelsea FC;10000000;10000000
+Lucas Ferreira;São Paulo Futebol Clube;Shakhtar Donetsk;5000000;10000000
+Isaque;Fluminense Football Club;Shakhtar Donetsk;1000000;10000000
+Marco Brescianini;Frosinone Calcio;Atalanta;8000000;10000000
+Tyler Morton;FC Liverpool;Olympique Lione;7000000;10000000
+Santiago Mouriño;Atlético de Madrid;Villarreal CF;3000000;10000000
+Kaye Furo;Club Bruges;FC Brentford;2500000;10000000
+Ricardo Mathias;Sport Club Internacional;Al-Ahli SFC;9000000;10000000
+Krzysztof Piatek;Basaksehir FK;Al-Duhail SC;8500000;10000000
+Saïmon Bouabré;AS Monaco;NEOM SC;300000;10000000
+Wallace Yan;Clube Regatas Flamengo;Red Bull Bragantino;6000000;10000000
+Gonçalo Borges;FC Porto;Feyenoord Rotterdam;5000000;10000000
+Yarek Gasiorowski;Valencia CF;PSV Eindhoven;7500000;9800000
+Saad Al-Nasser;Al-Taawoun FC;Al-Nassr FC;650000;9770000
+Julio Enciso;Brighton & Hove Albion;RC Strasburgo;22000000;9500000
+Sebastian Szymanski;Fenerbahce;Stade Rennes FC;12000000;9500000
+Aleksandar Stanković;Inter;Club Bruges;11000000;9500000
+Kento Shiogai;NEC Nijmegen;VfL Wolfsburg;2500000;9500000
+Jaidon Anthony;AFC Bournemouth;FC Burnley;9000000;9500000
+Nhoa Sangui;Stade Reims;Paris FC;2500000;9500000
+James Justin;Leicester City;Leeds United;13000000;9300000
+Tom Fellows;West Bromwich Albion;FC Southampton;10000000;9250000
+Hamed Al-Ghamdi;Al-Ettifaq FC;Al-Ittihad Club;250000;9160000
+Lorenzo Lucca;Udinese Calcio;SSC Napoli;22000000;9000000
+Willem Geubbels;FC San Gallo 1879;Paris FC;10000000;9000000
+Adam Aznou;FC Bayern Monaco;FC Everton;4000000;9000000
+Rubens;Clube Atlético Mineiro;Dinamo Mosca;6000000;9000000
+Matija Frigan;KVC Westerlo;Parma Calcio;7500000;9000000
+Natan;SSC Napoli;Real Betis Balompié;9000000;9000000
+Léo Scienza;1.FC Heidenheim 1846;FC Southampton;3000000;9000000
+Samuel Dahl;AS Roma;Benfica Lisbona;7000000;9000000
+Kyogo Furuhashi;Stade Rennes FC;Birmingham City;9000000;9000000
+Emerson Royal;AC Milan;Clube Regatas Flamengo;9000000;9000000
+Tajon Buchanan;Inter;Villarreal CF;6000000;9000000
+Mamadou Diakhon;Stade Reims;Club Bruges;3000000;9000000
+Rafiu Durosinmi;FC Viktoria Plzen;Pisa Sporting Club;7500000;9000000
+Luca Marianucci;Empoli FC;SSC Napoli;7500000;9000000
+Matheus Gonçalves;Clube Regatas Flamengo;Al-Ahli SFC;5000000;9000000
+Nathan Broadhead;Ipswich Town;Wrexham AFC;4500000;8700000
+Marcelino Núñez;Norwich City;Ipswich Town;6000000;8650000
+Youssef Chermiti;FC Everton;Glasgow Rangers;8000000;8600000
+Simon Banza;SC Braga;Al-Jazira Club;14000000;8500000
+Dennis Man;Parma Calcio;PSV Eindhoven;10000000;8500000
+Wesley;Sport Club Internacional;Al-Rayyan SC;9000000;8500000
+Cyriaque Irié;ESTAC Troyes;SC Friburgo;8000000;8500000
+Christian Ordóñez;CA Vélez Sarsfield;Parma Calcio;7000000;8500000
+Zian Flemming;FC Millwall;FC Burnley;6500000;8300000
+Murad Al-Hawsawi;Al-Khaleej FC;Al-Hilal SFC;400000;8300000
+Elia Caprile;SSC Napoli;Cagliari Calcio;9000000;8199999
+Wilfred Ndidi;Leicester City;Besiktas JK;15000000;8000000
+Mathias Kvistgaarden;Bröndby IF;Norwich City;15000000;8000000
+Facundo Torres;SE Palmeiras;Austin FC;13000000;8000000
+Nicola Zalewski;AS Roma;Inter;12000000;8000000
+Rodrigo Riquelme;Atlético de Madrid;Real Betis Balompié;12000000;8000000
+Zakaria Aboukhlal;FC Tolosa;Torino FC;12000000;8000000
+Leon Avdullahu;FC Basilea 1893;TSG 1899 Hoffenheim;10000000;8000000
+Ángel Correa;Atlético de Madrid;Tigres UANL;10000000;8000000
+Tsuyoshi Watanabe;KAA Gent;Feyenoord Rotterdam;9000000;8000000
+Mahdi Camara;Stade Brest 29;Stade Rennes FC;9000000;8000000
+Rav van den Berg;FC Middlesbrough;1.FC Colonia;4500000;8000000
+Shuto Machino;Holstein Kiel;Borussia Mönchengladbach;5000000;8000000
+Younes Ebnoutalib;SV 07 Elversberg;Eintracht Francoforte;6000000;8000000
+Oliver Sørensen;FC Midtjylland;Parma Calcio;7000000;8000000
+Ismail Jakobs;AS Monaco;Galatasaray;7000000;8000000
+Damion Downs;1.FC Colonia;FC Southampton;6000000;8000000
+Maximiliano Salas;Racing Club;CA River Plate;3800000;8000000
+Arthur Atta;FC Metz;Udinese Calcio;8000000;8000000
+Keny Arroyo;Besiktas JK;Cruzeiro Esporte Clube;7000000;8000000
+Gabriel Strefezza;Como 1907;Olympiacos Pireo;6000000;8000000
+John Victor;Botafogo de Futebol e Regatas;Nottingham Forest;8000000;8000000
+Samson Baidoo;Red Bull Salisburgo;RC Lens;8000000;8000000
+Mamadou Sangaré;Rapid Vienna;RC Lens;6000000;8000000
+Matt Turner;Nottingham Forest;Olympique Lione;2500000;8000000
+Tani Oluwaseyi;Minnesota United FC;Villarreal CF;5000000;8000000
+Jay Idzes;Venezia FC;US Sassuolo;7500000;8000000
+Julian Weigl;Borussia Mönchengladbach;Al-Qadsiah FC;6000000;8000000
+Nicolás Fernández Mercau;Elche CF;New York City FC;4000000;8000000
+Archie Brown;KAA Gent;Fenerbahce;7000000;8000000
+Álvaro Montoro;CA Vélez Sarsfield;Botafogo de Futebol e Regatas;3500000;7900000
+Román Vega;AA Argentinos Juniors;Zenit San Pietroburgo;5000000;7700000
+Marco Asensio;FC Paris Saint-Germain;Fenerbahce;20000000;7500000
+Pavel Sulc;FC Viktoria Plzen;Olympique Lione;10000000;7500000
+Jan Bednarek;FC Southampton;FC Porto;9000000;7500000
+Nicolò Tresoldi;Hannover 96;Club Bruges;9000000;7500000
+David Strelec;Slovan Bratislava;FC Middlesbrough;8000000;7500000
+Soumaïla Coulibaly;Borussia Dortmund;RC Strasburgo;8000000;7500000
+Noah Nartey;Bröndby IF;Olympique Lione;8000000;7500000
+Abbosbek Fayzullaev;CSKA Mosca;Basaksehir FK;8000000;7500000
+Jeremy Arévalo;Racing Santander;VfB Stoccarda;7000000;7500000
+Pape Demba Diop;Zulte Waregem;RC Strasburgo;1000000;7500000
+Torbjørn Heggem;West Bromwich Albion;Bologna FC;1200000;7500000
+Nadir Zortea;Cagliari Calcio;Bologna FC;5000000;7500000
+Ben Sheaf;Coventry City;Wrexham AFC;7000000;7500000
+Weslley Patati;Maccabi Tel Aviv;AZ Alkmaar;2500000;7300000
+Mariano Troilo;Club Atlético Belgrano;Parma Calcio;4000000;7200000
+Adrien Rabiot;Olympique Marsiglia;AC Milan;25000000;7000000
+Moses Simon;FC Nantes;Paris FC;12000000;7000000
+Aníbal Moreno;SE Palmeiras;CA River Plate;11000000;7000000
+Yacine Adli;AC Milan;Al-Shabab FC;11000000;7000000
+Mateo Cassierra;Zenit San Pietroburgo;Clube Atlético Mineiro;9000000;7000000
+Robin Gosens;1.FC Union Berlino;ACF Fiorentina;8000000;7000000
+Paxten Aaronson;Eintracht Francoforte;Colorado Rapids;8000000;7000000
+Yasin Özcan;Kasimpasa;Aston Villa U21;7500000;7000000
+David Odogu;VfL Wolfsburg;AC Milan;1500000;7000000
+Przemyslaw Frankowski;RC Lens;Galatasaray;7000000;7000000
+Fabian Rieder;Stade Rennes FC;FC Augusta;6000000;7000000
+Alan Minda;Cercle Brugge;Clube Atlético Mineiro;3000000;7000000
+August Priske;Djurgårdens IF;Birmingham City;1600000;7000000
+Roberto Firmino;Al-Ahli SFC;Al-Sadd SC;5000000;7000000
+Gessime Yassine;USL Dunkerque;RC Strasburgo;6000000;7000000
+Samuel Amo-Ameyaw;FC Southampton;RC Strasburgo;4000000;7000000
+Martial Godo;FC Fulham;RC Strasburgo;600000;7000000
+Eivind Helland;SK Brann;Bologna FC;6000000;7000000
+Demir Ege Tıknaz;Besiktas JK;SC Braga;6000000;7000000
+Félix Correia;Gil Vicente FC;LOSC Lilla;4000000;7000000
+Isaías Violante;Deportivo Toluca;CF América;3000000;7000000
+Vanderlan;SE Palmeiras;Red Bull Bragantino;3500000;7000000
+Japhet Tanganga;FC Millwall;Sheffield United;2500000;7000000
+Anel Ahmedhodzic;Sheffield United;Feyenoord Rotterdam;18000000;6900000
+Patrick Agyemang;Charlotte FC;Derby County;4000000;6900000
+Adilson Malanda;Charlotte FC;FC Middlesbrough;4000000;6900000
+Adam Idah;Celtic Glasgow;Swansea City;6500000;6900000
+Djordje Mihailovic;Colorado Rapids;Toronto FC;5000000;6850000
+Efraín Álvarez;Club Tijuana;Deportivo Guadalajara;5500000;6850000
+Georgiy Sudakov;Shakhtar Donetsk;Benfica Lisbona;32000000;6750000
+Luciano Valente;FC Groningen;Feyenoord Rotterdam;7000000;6750000
+Igor Matanovic;Eintracht Francoforte;SC Friburgo;5000000;6700000
+Jan Ziolkowski;Legia Varsavia;AS Roma;4000000;6600000
+Daniel Svensson;FC Nordsjaelland;Borussia Dortmund;12000000;6500000
+Yehvann Diouf;Stade Reims;OGC Nizza;12000000;6500000
+Félix Lemaréchal;RC Strasburgo;Club Bruges;10000000;6500000
+Keita Kosugi;Djurgårdens IF;Eintracht Francoforte;4000000;6500000
+Abdoulaye Ndiaye;ESTAC Troyes;Parma Calcio;4000000;6500000
+Alexsander;Al-Ahli SFC;Clube Atlético Mineiro;5000000;6500000
+Souleymane Faye;Granada CF;Sporting CP;1500000;6500000
+Jeremy Agbonifo;BK Häcken;RC Lens;5000000;6500000
+Nicolò Casale;SS Lazio;Bologna FC;6000000;6500000
+Douglas Augusto;FC Nantes;FK Krasnodar;6000000;6500000
+Santino Andino;CD Godoy Cruz Antonio Tomba;Panathinaikos FC;5000000;6450000
+Jefferson Savarino;Botafogo de Futebol e Regatas;Fluminense Football Club;9000000;6400000
+Wessam Abou Ali;Al Ahly FC;Columbus Crew;4000000;6400000
+Josh Coburn;FC Middlesbrough;FC Millwall;1500000;6400000
+Sebastian Tounekti;Hammarby IF;Celtic Glasgow;1200000;6400000
+Tetê;Panathinaikos FC;Grêmio Porto Alegrense;11000000;6200000
+Roberto Fernández;SC Braga;RCD Espanyol Barcellona;6000000;6200000
+Gianluca Gaetano;SSC Napoli;Cagliari Calcio;4000000;6200000
+Pedro Malheiro;Trabzonspor;Al-Wasl FC;6000000;6130000
+Gregore;Botafogo de Futebol e Regatas;Al-Rayyan SC;5000000;6020000
+Rasmus Højlund;Manchester United;SSC Napoli;35000000;6000000
+Nuno Tavares;FC Arsenal;SS Lazio;25000000;6000000
+Carlos Soler;FC Paris Saint-Germain;Real Sociedad;18000000;6000000
+Milan Škriniar;FC Paris Saint-Germain;Fenerbahce;15000000;6000000
+Bryan Gil;Tottenham Hotspur;Girona FC;15000000;6000000
+Rasmus Kristensen;Leeds United;Eintracht Francoforte;14000000;6000000
+Tariq Lamptey;Brighton & Hove Albion;ACF Fiorentina;11000000;6000000
+Azzedine Ounahi;Olympique Marsiglia;Girona FC;10000000;6000000
+Saël Kumbedi;Olympique Lione;VfL Wolfsburg;9000000;6000000
+Vaclav Cerny;VfL Wolfsburg;Besiktas JK;8000000;6000000
+Cuiabano;Botafogo de Futebol e Regatas;Nottingham Forest;8000000;6000000
+Carlos Forbs;Ajax Amsterdam;Club Bruges;8000000;6000000
+Jan-Carlo Simić;RSC Anderlecht;Al-Ittihad Club;8000000;6000000
+David Ricardo;Botafogo de Futebol e Regatas;Dinamo Mosca;7000000;6000000
+Sondre Ørjasæter;Sarpsborg 08 FF;FC Twente Enschede;7000000;6000000
+Pierre Ekwah;AFC Sunderland;AS Saint Étienne;7000000;6000000
+Marius Broholm;Rosenborg BK;LOSC Lilla;7000000;6000000
+Ludovit Reis;Amburgo SV;Club Bruges;7000000;6000000
+Michael Zetterer;SV Werder Brema;Eintracht Francoforte;4500000;6000000
+Taylan Bulut;FC Schalke 04;Besiktas JK;6000000;6000000
+Casper Tengstedt;Benfica Lisbona;Feyenoord Rotterdam;6000000;6000000
+Sidny Lopes Cabral;CF Estrela Amadora;Benfica Lisbona;2000000;6000000
+Sebastiaan Bornauw;VfL Wolfsburg;Leeds United;6000000;6000000
+Kevin Carlos;FC Basilea 1893;OGC Nizza;4500000;6000000
+Charles Vanhoutte;Union Saint-Gilloise;OGC Nizza;6000000;6000000
+Chico Lamba;FC Arouca;AS Saint Étienne;3000000;6000000
+Maxi Oyedele;Legia Varsavia;RC Strasburgo;4000000;6000000
+Florian Thauvin;Udinese Calcio;RC Lens;5000000;6000000
+Ilaix Moriba;RB Lipsia;Celta de Vigo;6000000;6000000
+Khellven;CSKA Mosca;SE Palmeiras;5000000;6000000
+Jefté;Glasgow Rangers;SE Palmeiras;4000000;6000000
+Álex Valle;FC Barcellona;Como 1907;6000000;6000000
+Zeidane Inoussa;BK Häcken;Swansea City;3000000;6000000
+Louis Munteanu;CFR Cluj;D.C. United;4500000;6000000
+Thalys;SE Palmeiras;UD Almería;2000000;6000000
+Luís Maximiano;UD Almería;NEOM SC;3000000;6000000
+Kaiky;UD Almería;Shabab Al-Ahli Club;1000000;6000000
+Bryan González;CF Pachuca;Deportivo Guadalajara;4500000;5980000
+Callum Doyle;Manchester City U21;Wrexham AFC;15000000;5800000
+Kepa Arrizabalaga;Chelsea FC;FC Arsenal;10000000;5800000
+Kiliann Sildillia;SC Friburgo;PSV Eindhoven;10000000;5800000
+Pierre Lees-Melou;Stade Brest 29;Paris FC;6000000;5800000
+Kota Takai;Kawasaki Frontale;Tottenham Hotspur;2500000;5800000
+Lucas Boyé;Granada CF;Deportivo Alavés;3500000;5800000
+Mohammed Abdulrahman;Al-Ettifaq FC;Al-Ahli SFC;550000;5760000
